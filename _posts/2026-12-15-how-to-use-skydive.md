@@ -144,7 +144,7 @@ Reddit 上 r/OpenAI 的[主讨论帖](https://www.reddit.com/r/OpenAI/comments/1
 
 > ps：Skydive 在侧边栏找不到？先确认账号是 Pro 或 Business Premium（见下节），再检查更新、彻底退出重开应用。
 
-## 五、哪些用户能体验：Pro 起步，Plus 无缘
+## 五、哪些用户能体验：Pro 起步，Plus 暂时无缘
 
 这是最多人关心的问题，一张表说清楚：
 
@@ -158,10 +158,10 @@ Reddit 上 r/OpenAI 的[主讨论帖](https://www.reddit.com/r/OpenAI/comments/1
 | Business Standard 席位 | ❌ 可联系管理员升级 |
 | **Business Premium 席位** | ✅ 每周 5 小时额度 |
 
-两个容易踩的坑：
-
-- **地区限制**：Pro 用户要在 EEA（欧洲经济区）、英国、瑞士**之外**才能用；Business Premium 席位全球可用（含上述地区）。国内 Pro 用户目前不受影响。
-- **平台限制**：只有 macOS 桌面应用，Windows 和网页版都没有。
+> ps：
+>
+> **地区方面**，Pro 用户要在 EEA（欧洲经济区）、英国、瑞士**之外**的地区才能用，Business Premium 席位全球可用（含上述地区）；
+> **平台方面**，目前只有 macOS 桌面应用，Windows 和网页版都还没有。
 
 ## 六、额度怎么算：和 ChatGPT / Codex 共用一个池子
 
@@ -177,7 +177,7 @@ Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Code
 
 > tips：Fastest 档是 Pro 500 独占，同样的额度只够跑 2.7 小时——除非你的任务真的对延迟极敏感，否则 Default 档的 25 小时实用性高得多。
 
-## 七、如何订阅：想用 Skydive，最低 Pro 100 起步
+## 七、如何订阅：想用 Skydive，最低 Pro 100刀 起步
 
 梳理一下订阅路径：
 
@@ -194,7 +194,7 @@ Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Code
 - Plus / Pro 均可咨询代充，自助平台下单拿卡密自己操作，**不用交账号密码**，一般 **2-10 分钟到账**；
 - 想先低成本体验 ChatGPT 本体的，官网镜像共享账号国内网络直连可用：登录地址 https://chatshare.biz/ ，购买地址 https://littlemagic8.github.io/buychat/ （镜像账号不含 Skydive，桌面 Agent 这类功能必须 Pro 起步的正式订阅）。
 
-## 八、隐私与安全：这件事 OpenAI 说得比较实
+## 八、隐私与安全
 
 电脑操控类产品大家最担心隐私，官方这次给的说法比较明确：
 
@@ -220,13 +220,6 @@ Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Code
 
 - OpenAI 官方公告：[Meet Skydive](https://openai.com/index/meet-skydive/)
 - 官方帮助中心：[Skydive on Mac](https://help.openai.com/articles/20001745)
-- Pro 档位说明：[About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)
-- 安全细节：[Skydive safety](https://deploymentsafety.openai.com/gpt-6-1-terra/skydive)
-- IT之家：[OpenAI 推出 Skydive：语音操控电脑，速度比现有语音功能快 17 倍](https://www.ithome.com/1/041/825.htm)
-- 小互：[OpenAI 发布 Skydive：开口就能操控整台 Mac](https://xiaohu.ai/article/openai-skydive)
-- X 实测：[@Mileson07 超级峰——Skydive 保姆级教程与四大场景实测](https://x.com/Mileson07/status/2132704898563371235)、[Matt Shumer 首发实测（via GitTrend）](https://x.com/GitTrend0x/status/2132656995199070434)
-- 社区讨论：[r/OpenAI 主帖（1.5K 赞）](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/meet_skydive_use_your_computer_at_the_speed_of)、[MacStories 深度评测](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again)
-- 本站相关：[ChatGPT Plus 限额与额度机制](https://littlemagic8.github.io/2025/05/12/chatgptplus-limit/)、[导出 ChatGPT 数据备份](https://littlemagic8.github.io/2025/08/14/how-to-export-gpt-data/)、[GPT-6 上手指南](https://littlemagic8.github.io/2026/09/23/how-to-use-gpt6/)
 
 ## 联系我们
 
