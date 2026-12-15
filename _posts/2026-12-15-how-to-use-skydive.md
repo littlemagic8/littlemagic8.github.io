@@ -23,11 +23,13 @@ tags:
 >
 > **ChatGPT Pro自助充值入口**：[https://littlemagic8.github.io/gptplus/purchase-gpt.html](https://littlemagic8.github.io/gptplus/purchase-gpt.html)（浏览器打开），客服微信：**aicygg888**（备注 **GPT代充**）
 >
-> Skydive 的使用门槛是 **ChatGPT Pro 起步（Plus 用不了）**，详见第四节。
+> Skydive 的使用门槛是 **ChatGPT Pro 起步（Plus 用不了）**，详见第五节。
 
 ## 一、Skydive 是什么：把「话」直接变成「操作」
 
-Skydive 的官方定位是「a new interface for your computer that turns words into actions」——一个把你说的话直接变成电脑操作的新界面。它内建在 **ChatGPT macOS 桌面应用**里，底层由 GPT-6 模型家族驱动（官方基准基于 GPT-6.1 Terra）。
+Skydive 的官方定位是「a new interface for your computer that turns words into actions」——一个把你说的话直接变成电脑操作的新界面。它内建在 **ChatGPT macOS 桌面应用**里（侧边栏一个入口 + 程序坞一个独立图标 + 屏幕上悬浮一个蓝色圆球），底层由 GPT-6 模型家族驱动（官方基准基于 GPT-6.1 Terra）。
+
+说人话：它有自己的**光标**，看得见你的屏幕，自己会点、会打字、会切应用。你在旁边用嘴指挥，它上手干活，全程实时直播给你看。官方口号就叫 **「You speak. Skydive does.」**——你开口，它动手。
 
 跟以前的 computer use 有什么本质区别？以前的模式是「截图 → 发给模型 → 模型给一个动作 → 再截图」一圈一圈轮询，每一步都在等；Skydive 换成了**实时视频流**——你的桌面画面连续不断推给模型，语音也作为音频流实时输入，模型边看边听边动手：
 
@@ -64,7 +66,52 @@ Fastest 档的点击速度最高能到每分钟 300 次——这个数字意味�
 - **部分应用会限制输入速度**——系统级节流它绕不开；
 - **风控类操作要盯紧**——发消息、永久删除文件这类动作它自己会先暂停确认，但复杂任务还是建议人在旁边看着。
 
-## 三、怎么用：五步上手
+## 三、大家拿它干什么：X 和社区里的真实用例
+
+发布没几天，X 上和 OpenAI 社区已经被各种玩法刷屏了。挑一波有代表性的，按场景分四类：
+
+**① 指挥别的 AI 干活（意外地热门）**
+
+X 博主 [@Mileson07 超级峰](https://x.com/Mileson07/status/2132704898563371235)的开场实测就很有代表性：对着麦克风说「Codex 这边这张效果图不太好，你帮我安排它重新生成一张」——Skydive 自己切到 Codex、把改写好的指令打进输入框、点发送，Codex 开始重画。全程手没碰键盘。**Codex 成了工具，Skydive 成了指挥 Codex 的 Agent**——写提示词的活都省了。
+
+![实拍：语音让 Skydive 指挥 Codex 重新生成效果图（图源：超级峰）](/img/2026-12-15-how-to-use-skydive/case-codex.png)
+
+**② 把屏幕当画布**
+
+OpenAI 官方直播里，工程师 Luke 让它在 Illustrator 里画一个教室挂钟——**时针分针指着当下真实时间**，画完一句「换成瑞士铁路钟的风格」当场重画：
+
+![实拍：官方直播中 Skydive 在 Illustrator 里画出的挂钟，时针分针对应真实时间](/img/2026-12-15-how-to-use-skydive/case-clock.png)
+
+更离谱的是让它在 Photo Booth 里当石头剪刀布裁判：识别双方手势、屏幕上标名字记分（下图里 Ryan 0 比 1 暂时落后 Luke）、给赢家拍照，全程没人碰鼠标。国内博主让它「画一张今天的天气图，就画在我屏幕上」，桌面直接出现太阳、云朵和「东京·今天，晴 8°C」。Peter Yang 更狠：让它一笔一笔画梵高风格的夜景，还用它打赢了星际争霸 2（人族 SCV 加枪兵 rush 电脑）。
+
+![实拍：官方直播中 Skydive 在 Photo Booth 里当石头剪刀布裁判，屏幕上自动标注人名和比分](/img/2026-12-15-how-to-use-skydive/case-rps.png)
+
+**③ 软件里的跑腿活（最实用的一类）**
+
+| 谁 | 干了什么 |
+| :--- | :--- |
+| MacStories 主编 Viticci | 语音口述需求，Skydive 从零搭好一个抓 RSS 的 Shortcuts 快捷指令，全程只在权限弹窗停了一下 |
+| X 用户 shaunralston | 一次亚马逊下单、三条 iMessage、一份医疗表格，全程动嘴 |
+| Florian Gallwitz | 操作 Audacity 剪音频、订歌剧票，评价是「速度远超人类」 |
+| 中文 YouTube 实测 | 语音添加谷歌日历事件、让它自己开浏览器查新闻再整理成摘要 |
+| 国内博主 | 让它在 1 小时的 QuickTime 录像里找到「戴墨镜的那个人」，快进扫描、精准暂停在他出场那一帧 |
+| Gmail 写信演示 | 给 Andrew 写一封主题为 Skydive 的邮件，然后一句一句口头改：加首诗、给每个 Skydive 划下划线、换 Comic Sans 大字——边说边变 |
+
+Reddit 上 r/OpenAI 的[主讨论帖](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/meet_skydive_use_your_computer_at_the_speed_of)（1.5K 赞、600+ 评论）里，最高频的总结就一句：**重复性的桌面杂务，从此不用亲手干了**。
+
+表格里的「录像里找人」长这样——让它在一小时发布会录像里找「戴墨镜的那个人」，它自己快进扫描，屏幕上挂着任务气泡，找到后精准暂停在他出场：
+
+![实拍：Skydive 在 QuickTime 里按指令找「戴墨镜的人」，快进扫描中](/img/2026-12-15-how-to-use-skydive/case-quicktime.png)
+
+**④ 以前用不了电脑的人**
+
+这条最动人：肌肉萎缩症患者 Steve Way（无法使用鼠标键盘）在 Premiere 里**纯语音剪片**——「播放头到 15:15」「把这段往左挪」「曝光加 2」，最后导出一个叫「I Love Me」的成片。Reddit 无障碍讨论区一片「game changer」。
+
+![实拍：Steve Way 语音指挥 Skydive 在 Premiere 里剪片](/img/2026-12-15-how-to-use-skydive/case-premiere.png)
+
+**也别说没有翻车**。AI 创业者 Matt Shumer 的[热帖](https://x.com/GitTrend0x/status/2132656995199070434)（17.8 万浏览）实测让它打开 Codex，结果它通过 Spotlight 启动了一个旧版本，他反复打断纠正了好几轮。他的结论很中肯：**「非常 v1——但快起来的时候，真像钢铁侠里的贾维斯。」**快到出错也是一瞬间的事，所以刹车（双击 Esc）一定要练熟。
+
+## 四、怎么用：五步上手
 
 前提：一台 Mac（Windows 版官方说「coming soon」，还没上），ChatGPT 桌面应用升到最新版。
 
@@ -97,7 +144,7 @@ Fastest 档的点击速度最高能到每分钟 300 次——这个数字意味�
 
 > ps：Skydive 在侧边栏找不到？先确认账号是 Pro 或 Business Premium（见下节），再检查更新、彻底退出重开应用。
 
-## 四、哪些用户能体验：Pro 起步，Plus 无缘
+## 五、哪些用户能体验：Pro 起步，Plus 无缘
 
 这是最多人关心的问题，一张表说清楚：
 
@@ -116,7 +163,7 @@ Fastest 档的点击速度最高能到每分钟 300 次——这个数字意味�
 - **地区限制**：Pro 用户要在 EEA（欧洲经济区）、英国、瑞士**之外**才能用；Business Premium 席位全球可用（含上述地区）。国内 Pro 用户目前不受影响。
 - **平台限制**：只有 macOS 桌面应用，Windows 和网页版都没有。
 
-## 五、额度怎么算：和 ChatGPT / Codex 共用一个池子
+## 六、额度怎么算：和 ChatGPT / Codex 共用一个池子
 
 Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Codex 共用的那份额度。上表的周小时数是「把额度全部花在 Skydive 上」的理论上限——你又聊天又跑 Codex 的话，Skydive 可用时间相应变短。
 
@@ -130,7 +177,7 @@ Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Code
 
 > tips：Fastest 档是 Pro 500 独占，同样的额度只够跑 2.7 小时——除非你的任务真的对延迟极敏感，否则 Default 档的 25 小时实用性高得多。
 
-## 六、如何订阅：想用 Skydive，最低 Pro 100 起步
+## 七、如何订阅：想用 Skydive，最低 Pro 100 起步
 
 梳理一下订阅路径：
 
@@ -147,7 +194,7 @@ Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Code
 - Plus / Pro 均可咨询代充，自助平台下单拿卡密自己操作，**不用交账号密码**，一般 **2-10 分钟到账**；
 - 想先低成本体验 ChatGPT 本体的，官网镜像共享账号国内网络直连可用：登录地址 https://chatshare.biz/ ，购买地址 https://littlemagic8.github.io/buychat/ （镜像账号不含 Skydive，桌面 Agent 这类功能必须 Pro 起步的正式订阅）。
 
-## 七、隐私与安全：这件事 OpenAI 说得比较实
+## 八、隐私与安全：这件事 OpenAI 说得比较实
 
 电脑操控类产品大家最担心隐私，官方这次给的说法比较明确：
 
@@ -161,8 +208,9 @@ Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Code
 
 ## 总结
 
-- Skydive 是内建在 ChatGPT Mac 桌面应用里的实时电脑操控 Agent，GPT-6 家族驱动，实时视频流替代了旧的截图轮询；
+- Skydive 是内建在 ChatGPT Mac 桌面应用里的实时电脑操控 Agent，GPT-6 家族驱动，实时视频流替代了旧的截图轮询——你开口，它动手；
 - 官方数据：响应快 17-26 倍，OSWorld 2.1 单任务 11 分钟缩到 2 分钟（人类中位数 1.6 小时）；
+- 真实用例已经跑遍四大场景：指挥 Codex 干活、屏幕当画布（画挂钟/当裁判）、软件跑腿（订票/填表/搭快捷指令/剪视频）、无障碍辅助（肌肉萎缩症患者纯语音剪片）；
 - 语音/文字随时切换、话没说完就动手、中途可插话改需求、双击 Esc 随时叫停；
 - **使用门槛：Pro 100（$100/月）起步，Plus 用不了**；Business Premium 全球可用；仅 macOS，EEA/英国/瑞士的 Pro 用户暂缓；
 - 额度和 ChatGPT/Codex 共用：Pro 100 每周 5h / Pro 200 每周 10h / Pro 500 每周 25h（Fastest 2.7h）；
@@ -176,6 +224,8 @@ Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Code
 - 安全细节：[Skydive safety](https://deploymentsafety.openai.com/gpt-6-1-terra/skydive)
 - IT之家：[OpenAI 推出 Skydive：语音操控电脑，速度比现有语音功能快 17 倍](https://www.ithome.com/1/041/825.htm)
 - 小互：[OpenAI 发布 Skydive：开口就能操控整台 Mac](https://xiaohu.ai/article/openai-skydive)
+- X 实测：[@Mileson07 超级峰——Skydive 保姆级教程与四大场景实测](https://x.com/Mileson07/status/2132704898563371235)、[Matt Shumer 首发实测（via GitTrend）](https://x.com/GitTrend0x/status/2132656995199070434)
+- 社区讨论：[r/OpenAI 主帖（1.5K 赞）](https://www.reddit.com/r/OpenAI/comments/1ykvcc8/meet_skydive_use_your_computer_at_the_speed_of)、[MacStories 深度评测](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again)
 - 本站相关：[ChatGPT Plus 限额与额度机制](https://littlemagic8.github.io/2025/05/12/chatgptplus-limit/)、[导出 ChatGPT 数据备份](https://littlemagic8.github.io/2025/08/14/how-to-export-gpt-data/)、[GPT-6 上手指南](https://littlemagic8.github.io/2026/09/23/how-to-use-gpt6/)
 
 ## 联系我们
