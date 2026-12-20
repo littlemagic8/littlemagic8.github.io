@@ -160,9 +160,9 @@ X Subscription 把四条产品线合成一个订阅体系：
 ### 国内用户没有境外信用卡怎么办？
 
 - **自助充值平台**：[https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/)（支付宝/微信付款，网站下方有购买卡密和使用教程）；
-- **人工代充**：微信联系 **aicygg888**（备注：代充）。
+- **人工代充**：微信联系 **aiccps888**（备注：代充）。
 
-独立SuperGrok 卡密自助充值教程可参考：[一分钟三步搞定SuperGrok订阅充值](https://littlemagic8.github.io/2026/08/14/how-to-sub-supergrok/)，X Subscription 开放代充后会同步更新入口（**目前需要联系客服 aicygg888，给卡代充**）。
+独立SuperGrok 卡密自助充值教程可参考：[一分钟三步搞定SuperGrok订阅充值](https://littlemagic8.github.io/2026/08/14/how-to-sub-supergrok/)，X Subscription 开放代充后会同步更新入口（**目前需要联系客服 aiccps888，给卡代充**）。
 
 ## 四、X Subscription 不同会员额度有多少？
 
@@ -249,12 +249,12 @@ X Subscription 这次更新**一份订阅打通 AI 聊天、任务自动化和�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -268,7 +268,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -279,7 +279,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

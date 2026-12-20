@@ -14,7 +14,7 @@ tags:
 
 之前很多童鞋发现礼品卡步骤太繁琐了，目前我使用的是自动充值系统，底层也是使用礼品卡，但是不需要自己去操作 apple 信息，非常方便 https://littlemagic8.github.io/gptplus/purchase-gpt.html ，保证正规，稳定运行一年多了，
 
-不会操作的，也可以加我微信 aicygg888  帮忙充值～
+不会操作的，也可以加我微信 aiccps888  帮忙充值～
 
 > tips:
  · 想省心省力又快又稳？
@@ -144,7 +144,7 @@ tags:
 防失联客服 微信
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**
@@ -154,7 +154,7 @@ aicygg888
 
 可代付 Gpt Pro、Team，无需上号，详情找客服！
 
-大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，可以直接找我微信：aicygg888
+大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，可以直接找我微信：aiccps888
 
 1. 出 Midjourney 30刀 质保/不质保
 2. 出 ChatGPT pro200刀质保
@@ -176,7 +176,7 @@ aicygg888
 🔟 krea 35刀
 🎉 ponde30刀
 
-## **小提示：如果你想使用更多 AI 产品，可以联系 V: aicygg888**
+## **小提示：如果你想使用更多 AI 产品，可以联系 V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成 ChatGPT 订阅教程：ChatGPTplus 独享账号的自助订阅升级（无需开通 visa、master 等支付卡片、无痛解决 chatGPTplus 支付问题）**
 >
@@ -186,7 +186,7 @@ aicygg888
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT Plus 独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude Pro 订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -194,7 +194,7 @@ aicygg888
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

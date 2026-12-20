@@ -15,7 +15,7 @@ tags:
 
 1. **X 账号**：先登录官网 [https://x.com](https://x.com)
 2. **X 账号 ID**：用书签脚本一键提取（**不是密码，也不是随便写的 @用户名**）
-3. **卡密**：X Premium+ 自助充值系统所需的卡密（需要卡代充联系：**aicygg888** / **aicygg789**）
+3. **卡密**：X Premium+ 自助充值系统所需的卡密（需要卡代充联系：**aiccps888** / **aicygg789**）
 
 > **选档：** Premium+ 是最高档：几乎无广告、最高回复加权、最高 Grok 额度、Articles / Radar。只要蓝标、预算有限，走 [X Premium 标准版](https://littlemagic8.github.io/2026/08/16/how-to-sub-x/) 即可。
 
@@ -94,7 +94,7 @@ tags:
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**X代充**（加的人多，微信防频繁，请扫码）

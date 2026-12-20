@@ -176,7 +176,7 @@ tags:
 
 1. 国家区号与 HeroSMS 号码一致（如英国 **+44**）；  
 2. 填入刚买到的号码（注意不要重复写区号）；  
-3. 发送方式选 **短信**（本次不选 WhatsApp，如需此种方式也可以给下载WhatsApp，用herosms给WhatsApp接码，再给Codex接码（因为需要使用多次手机号接收验证码就不能选20分钟，至少选一天期限的，如果需要详细指导可以添加客服V：aicygg888 或者 aicygg789 备注：WhatsApp接码））；  
+3. 发送方式选 **短信**（本次不选 WhatsApp，如需此种方式也可以给下载WhatsApp，用herosms给WhatsApp接码，再给Codex接码（因为需要使用多次手机号接收验证码就不能选20分钟，至少选一天期限的，如果需要详细指导可以添加客服V：aiccps888 或者 aicygg789 备注：WhatsApp接码））；
 4. 点击 **继续**。
 
 ![选择短信并继续](/img/image-20260810231533282.png)
@@ -301,7 +301,7 @@ Codex 改的是你本机项目时，**文件在本地**。账号登录出问题�
 
 
 
-**小提示：** 如果你想使用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok、Codex 相关会员等），可以联系微信：**aicygg888** / **aicygg789**。
+**小提示：** 如果你想使用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok、Codex 相关会员等），可以联系微信：**aiccps888** / **aicygg789**。
 
 ## 联系我们
 
@@ -312,14 +312,14 @@ Codex 改的是你本机项目时，**文件在本地**。账号登录出问题�
 防失联客服 微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁！请扫码）
 
 可代付 GPT Pro、Team，无需上号，详情找客服。
 
-大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，微信：**aicygg888**
+大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，微信：**aiccps888**
 
 1. 出 Midjourney 30 刀 质保/不质保  
 2. 出 ChatGPT Pro 200 刀质保  
@@ -331,7 +331,7 @@ aicygg888
 **低价代打以下 AI 产品，全部比官网价格低（无质保）**  
 1️⃣ gptplus 成品/链接代充 2️⃣ pika 3️⃣ flowith 4️⃣ manus 5️⃣ naturalreader 6️⃣ runway 7️⃣ minimax 8️⃣ bolt.new 9️⃣ lovart 🔟 krea 🎉 ponde  
 
-## **小提示：如果你想使用更多 AI 产品，可以联系 V: aicygg888**
+## **小提示：如果你想使用更多 AI 产品，可以联系 V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成 ChatGPT 订阅教程：ChatGPTplus 独享账号的自助订阅升级**
 >
@@ -341,7 +341,7 @@ aicygg888
 
 方式一：通过教程自行购买  
 
-（遇到问题联系微信：aicygg888；登录地址：https://chatshare.biz/ ；购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题联系微信：aiccps888；登录地址：https://chatshare.biz/ ；购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT Plus 独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/  
 > - **Claude Pro 订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/  
@@ -349,7 +349,7 @@ aicygg888
 
 不想自己注册，可用方式二：
 
-> *方式二：添加微信购买 微信：***aicygg888** *（备注镜像账号）*
+> *方式二：添加微信购买 微信：***aiccps888** *（备注镜像账号）*
 
 欢迎加微信：
 

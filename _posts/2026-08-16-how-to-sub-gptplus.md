@@ -14,7 +14,7 @@ tags:
 ## 准备工作
 
 1. **ChatGPT 账号**：先登录官网 [https://chatgpt.com](https://chatgpt.com)。建议是 **Free / 会员已过期**；当前还在 Plus / Pro 有效期内的号，充值可能会覆盖当前会员
-2. **卡密**：ChatGPT Plus 自助充值系统所需的卡密（需要卡代充联系：**aicygg888** / **aicygg789**）
+2. **卡密**：ChatGPT Plus 自助充值系统所需的卡密（需要卡代充联系：**aiccps888** / **aicygg789**）
 
 > **重要：** 默认只支持 Plus 已过期或本身没有会员的账号。如需强制覆盖，请先联系上面客服咨询。
 
@@ -83,11 +83,11 @@ tags:
 
 ![image-20260816115100243](/img/2026-08-16-how-to-sub-gptplus/gpt-plus-done.png)
 
-> **tips：** 设置 → 订阅 / Billing 里能看到更多账单信息。Pro / Codex 额度另购请微信 **aicygg888**。
+> **tips：** 设置 → 订阅 / Billing 里能看到更多账单信息。Pro / Codex 额度另购请微信 **aiccps888**。
 
 到这里订阅就全部结束了，可以去用 Plus 的最新模型、Codex 和生图。
 
-> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok、X Premium+ 等），微信：**aicygg888** / **aicygg789**。
+> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok、X Premium+ 等），微信：**aiccps888** / **aicygg789**。
 >
 > 其它代充见：[https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/)
 >
@@ -104,7 +104,7 @@ tags:
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）

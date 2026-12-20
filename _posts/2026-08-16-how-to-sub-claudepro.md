@@ -15,11 +15,11 @@ tags:
 
 1. **Claude 账号**：先登录官网 [https://claude.ai](https://claude.ai)，必须是 **Free**
 2. **用户 ID**：在 [claude.ai/settings/account](https://claude.ai/settings/account) 复制，**不要给密码**，也**不要填团队 ID**
-3. **卡密**：Claude Pro 自助充值系统所需的卡密（需要卡代充联系：**aicygg888** / **aicygg789**）
+3. **卡密**：Claude Pro 自助充值系统所需的卡密（需要卡代充联系：**aiccps888** / **aicygg789**）
 
 > **风险说明：** 近期国内不少 Claude 账号被官方风控封禁，和代充无关。封号后订阅一般不退。不能接受这个风险，请不要下单。
 >
-> 自助系统只充 **Pro**。需要 **Max** 请联系客服：**aicygg888** / **aicygg789**。
+> 自助系统只充 **Pro**。需要 **Max** 请联系客服：**aiccps888** / **aicygg789**。
 
 下面是获取卡密和用户 ID 的详细图文步骤。
 
@@ -88,11 +88,11 @@ tags:
 
 ![到账后相当于开通了 Subscribe to Pro 这一档](/img/2026-08-16-how-to-sub-claudepro/upgrade-2.png)
 
-> **tips：** 重新登录后仍是 Free，拿订单号和用户 ID 找客服 **aicygg888**。
+> **tips：** 重新登录后仍是 Free，拿订单号和用户 ID 找客服 **aiccps888**。
 
 到这里订阅就全部结束了。Claude Pro 适合长文、写代码、多轮深度对话。
 
-> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok、X Premium+ 等），微信：**aicygg888** / **aicygg789**。
+> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok、X Premium+ 等），微信：**aiccps888** / **aicygg789**。
 >
 > 其它代充见：[https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/)
 >
@@ -109,7 +109,7 @@ tags:
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Claude代充**（加的人多，微信防频繁，请扫码）

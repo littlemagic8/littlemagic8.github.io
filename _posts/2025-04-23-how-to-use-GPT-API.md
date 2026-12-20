@@ -138,7 +138,7 @@ wildCard官网：https://littlemagic8.github.io/pay/
 
 ![img](https://pica.zhimg.com/80/v2-a05dcd2ffb52ad6a177b6f42426046a6_720w.png)
 
-## 小提示：如果你想使用更多AI产品，可以联系V: aicygg888
+## 小提示：如果你想使用更多AI产品，可以联系V: aiccps888
 
 > **PS:如果你需要开通自己的ChatGPT Plus、Claude Pro的个人独享账号可以参考教程：**[**使用支付方式订阅开通ChatGPT Plus、Claude Pro教程**](https://littlemagic8.github.io/2024/09/04/update-ChatGPT-Plus/) 
 >
@@ -146,7 +146,7 @@ wildCard官网：https://littlemagic8.github.io/pay/
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888
+（遇到问题，联系微信：aiccps888
 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录
 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
@@ -156,7 +156,7 @@ wildCard官网：https://littlemagic8.github.io/pay/
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

@@ -15,7 +15,7 @@ tags:
 
 注意！！！注意！！！注意！！！
 
-Google 的黑五已经结束了，大家不用再试了！！！，需要正价正规充值Gemini AI可以联系客服（aicygg888）！
+Google 的黑五已经结束了，大家不用再试了！！！，需要正价正规充值Gemini AI可以联系客服（aiccps888）！
 
 
 
@@ -27,7 +27,7 @@ Google 的黑五压轴福利来了：**Google AI Pro 年付直接 5 折，$199.9
 - **官方套餐对比页**：[https://one.google.com/about/google-ai-plans](https://one.google.com/about/google-ai-plans)
 - **Gemini 端订阅页**：[https://gemini.google/subscriptions](https://gemini.google/subscriptions)
 
-> **年付 AI Pro 半价 $99.99 用一年（含 Gemini 4 Neon、5TB 存储、家庭共享 5 人），账号归属地/年龄/账号类型三样合规就能上车；支付需要国际卡，没有可以联系客服（aicygg888）代充。**
+> **年付 AI Pro 半价 $99.99 用一年（含 Gemini 4 Neon、5TB 存储、家庭共享 5 人），账号归属地/年龄/账号类型三样合规就能上车；支付需要国际卡，没有可以联系客服（aiccps888）代充。**
 
 ## 一、活动详情：时间、价格、谁能买
 
@@ -114,7 +114,7 @@ Google One 的订阅走 **Google Play 支付体系**，只认**国际信用卡/�
 >
 > ChatGPT Plus/Pro 等其它代充：[https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/)
 >
-> 客服微信：**aicygg888**（备注：Gemini 黑五代充）
+> 客服微信：**aiccps888**（备注：Gemini 黑五代充）
 
 支付宝/微信付款、几分钟到账、无需账密，账号全程自己掌控。
 
@@ -174,11 +174,11 @@ Google 看的是账号的国家/地区归属，不是当前 IP。按第三节③
 
 **5. 绑卡总失败怎么办？**
 
-90% 是卡账单国家/邮编和表单填的不一致，或者卡不支持 Google Play。按第六节第 4 步核对，或直接找aicygg888卡代充（卡信息由我们提供、配套教程，见第五节入口）。
+90% 是卡账单国家/邮编和表单填的不一致，或者卡不支持 Google Play。按第六节第 4 步核对，或直接找aiccps888卡代充（卡信息由我们提供、配套教程，见第五节入口）。
 
 **6. 不想折腾账号资格和国际卡，还有别的办法吗？**
 
-可以直接购买 Gemini 成品号，开箱即用：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html)，或联系微信 **aicygg888**（备注：Gemini）。
+可以直接购买 Gemini 成品号，开箱即用：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html)，或联系微信 **aiccps888**（备注：Gemini）。
 
 ## 总结
 
@@ -193,12 +193,12 @@ Google 看的是账号的国家/地区归属，不是当前 IP。按第三节③
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Gemini黑五**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -212,7 +212,7 @@ aicygg888
 
 **方式一：官网镜像（官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -223,7 +223,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

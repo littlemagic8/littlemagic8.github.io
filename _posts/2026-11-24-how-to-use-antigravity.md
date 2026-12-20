@@ -27,7 +27,7 @@ tags:
 
 > tips: Antigravity 对个人 Gmail 免费开放，但九成的“用不了”都卡在**账号地区归属**和**登录验证**这两关。不想折腾账号和网络的，可以直接上 Gemini 成品号 / 代充：https://littlemagic8.github.io/gptplus/purchase-gemini.html
 >
-> 遇到问题联系微信：aicygg888
+> 遇到问题联系微信：aiccps888
 
 ---
 
@@ -224,7 +224,7 @@ Antigravity 有两种工作方式，对应两类活：
 | 日常用 Agent 写项目 | Google AI Pro，配额更宽裕 |
 | 重度多任务并行 + 最新最强模型 | Google AI Ultra |
 
-> tips: 升级 Google AI Pro 需要境外支付方式，国内信用卡走不通。想直接升级 Pro / Ultra 的，可以走我们的 Gemini 代充：https://littlemagic8.github.io/gptplus/purchase-gemini.html ，或加微信 aicygg888 咨询。
+> tips: 升级 Google AI Pro 需要境外支付方式，国内信用卡走不通。想直接升级 Pro / Ultra 的，可以走我们的 Gemini 代充：https://littlemagic8.github.io/gptplus/purchase-gemini.html ，或加微信 aiccps888 咨询。
 
 另外提醒一句：官方 FAQ 明确警告，**用第三方工具（如 Claude Code 等）接入 Antigravity 登录属于违反服务条款，可能导致账号被暂停或封禁**。想用 AI 写代码，直接用 Antigravity 内置的 Gemini 就好，别拿账号冒险。
 
@@ -286,7 +286,7 @@ Antigravity 的上手门槛不在软件本身，而在**账号条件**：
 
 ---
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -298,7 +298,7 @@ Antigravity 的上手门槛不在软件本身，而在**账号条件**：
 
 **方式一：官网镜像（官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -310,7 +310,7 @@ Antigravity 的上手门槛不在软件本身，而在**账号条件**：
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

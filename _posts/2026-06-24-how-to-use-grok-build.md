@@ -196,7 +196,7 @@ Grok Build 的 CLI 额度与 grok.com 网页端 **共享同一 SuperGrok 订阅�
 
 > **PS**：官方订阅需要国际 Visa/Master 卡，国内支付方式不支持。下面提供国内最稳妥的代充方式。
 >
-> SuperGrok 可以自助代充订阅！需要 SuperGrok Heavy 或者 X Premium+ 可以找客服（aicygg888）
+> SuperGrok 可以自助代充订阅！需要 SuperGrok Heavy 或者 X Premium+ 可以找客服（aiccps888）
 
 ---
 
@@ -206,7 +206,7 @@ Grok Build 的 CLI 额度与 grok.com 网页端 **共享同一 SuperGrok 订阅�
 
 ### 准备工作
 
-1. **获取卡密**：联系客服微信 **aicygg888**（备注 Grok 代充），或访问 [SuperGrok 代充平台](https://littlemagic8.github.io/gptplus/purchase-grok.html) https://littlemagic8.github.io/gptplus/purchase-grok.html （浏览器打开）购买充值码。
+1. **获取卡密**：联系客服微信 **aiccps888**（备注 Grok 代充），或访问 [SuperGrok 代充平台](https://littlemagic8.github.io/gptplus/purchase-grok.html) https://littlemagic8.github.io/gptplus/purchase-grok.html （浏览器打开）购买充值码。
 2. **获取 Grok 用户 ID**：见下方步骤说明。
 
 ![SuperGrok 代充平台](https://raw.githubusercontent.com/littlemagic8/img-repo/refs/heads/main/img/image-20260623234852538.png)
@@ -389,7 +389,7 @@ Grok Build 仍在快速迭代，建议结合你的项目实际尝试。如果你
 防失联客服 QQ/微信同号
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**
@@ -399,7 +399,7 @@ aicygg888
 
 可代付 Gpt Pro、Team，无需上号，详情找客服！
 
-大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，可以直接找我微信：aicygg888
+大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，可以直接找我微信：aiccps888
 
 1. 出 Midjourney 30刀 质保/不质保
 2. 出 ChatGPT pro200刀质保
@@ -421,7 +421,7 @@ aicygg888
 🔟 krea 35刀
 🎉 ponde30刀
 
-## **小提示：如果你想使用更多 AI 产品，可以联系 V: aicygg888**
+## **小提示：如果你想使用更多 AI 产品，可以联系 V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成 ChatGPT 订阅教程：ChatGPTplus 独享账号的自助订阅升级（无需开通 visa、master 等支付卡片、无痛解决 chatGPTplus 支付问题）**
 >
@@ -431,7 +431,7 @@ aicygg888
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT Plus 独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude Pro 订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -439,7 +439,7 @@ aicygg888
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

@@ -23,7 +23,7 @@ tags:
 
 聊了一些，说是后续会尽量合规的去运营
 
-下周一也就是过两天的事情，到时候看看他们官网能否恢复访问，并且能否正常虚拟卡业务**（后续如果回复会第一时间给大家说，可以添加我微信获取最新消息：aicygg888(同时这边也有很多之前wildcard的AI服务可以代充，有需要随时找我))**
+下周一也就是过两天的事情，到时候看看他们官网能否恢复访问，并且能否正常虚拟卡业务**（后续如果回复会第一时间给大家说，可以添加我微信获取最新消息：aiccps888(同时这边也有很多之前wildcard的AI服务可以代充，有需要随时找我))**
 
 因为我出海这类似业务也两年了，我听说的是不止是野卡，其他比较小众的虚拟卡平台甚至只服务于B端的都是要关闭的，大家很多去搞了虚拟货币进行支付了~ 看来虚拟货币会越来越流行！
 
@@ -54,7 +54,7 @@ tags:
 
 # 其它代充服务
 
-大家还需要Grok、Gemini、Claude、Cursor等AI工具均可代充，可以直接找我微信：aicygg888
+大家还需要Grok、Gemini、Claude、Cursor等AI工具均可代充，可以直接找我微信：aiccps888
 
 1. 出Midjourney 30刀 质保/不质保
 
@@ -81,7 +81,7 @@ tags:
 🔟 krea 35刀
 🎉ponde30刀
 
-## **小提示：如果你想使用更多AI产品，可以联系V: aicygg888**
+## **小提示：如果你想使用更多AI产品，可以联系V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成ChatGPT订阅教程：ChatGPTplus独享账号的自助订阅升级（无需开通visa、master等支付卡片、无痛解决chatGPTplus支付问题）**
 >
@@ -91,7 +91,7 @@ tags:
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT** **Plus独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude** **Pro订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -99,7 +99,7 @@ tags:
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

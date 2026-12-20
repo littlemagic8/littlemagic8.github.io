@@ -104,7 +104,7 @@ Cursor是个AI驱动的IDE（集成开发环境），最近集成了Claude 3.7 S
 
 ### **3.2 方案二：我的原生镜像站**
 
-我自己搞了个镜像站: https://chatshare.biz/  (需要找我：aicygg888)，直接接入Claude 3.7 Sonnet，专为国内用户优化。
+我自己搞了个镜像站: https://chatshare.biz/  (需要找我：aiccps888)，直接接入Claude 3.7 Sonnet，专为国内用户优化。
 
 ![img](https://picx.zhimg.com/80/v2-50ceb88019366ec84d093f35a109a8c6_720w.jpeg)
 
@@ -143,7 +143,7 @@ Claude 3.7 Sonnet不愧是2025年的AI新宠，性能炸裂，玩法多样。只
 > 不想自己注册账号，可以用方式二
 >
 > > 方式二：添加微信购买
-> > 微信：**aicygg888** (备注镜像账号哦)
+> > 微信：**aiccps888** (备注镜像账号哦)
 
 欢迎加微信
 

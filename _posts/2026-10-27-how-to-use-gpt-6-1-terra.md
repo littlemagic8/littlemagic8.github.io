@@ -83,7 +83,7 @@ GitHub 早期测试里，Terra 完成的终端任务和 C# 编程任务明显多
 
 已经是 Plus、Pro、Business、Enterprise 或 Edu 的，在 ChatGPT Work 和 Codex 的模型列表里选 GPT-6.1 Terra。充值系统开通的是 Plus。限额仍按官网套餐。
 
-> 充值遇到问题，微信 **aicygg888**，备注 **GPT代充**。
+> 充值遇到问题，微信 **aiccps888**，备注 **GPT代充**。
 
 ### 常见问题
 
@@ -100,7 +100,7 @@ GitHub 早期测试里，Terra 完成的终端任务和 C# 编程任务明显多
 这两档也可以用 Terra。充值系统开通的是 Plus。
 
 **多久到账？**
-一般几分钟。超过充值页写的时间还没有 Plus，把订单号发给 aicygg888，备注 **GPT代充**。
+一般几分钟。超过充值页写的时间还没有 Plus，把订单号发给 aiccps888，备注 **GPT代充**。
 
 ---
 
@@ -303,12 +303,12 @@ Intelligence Index 上，**GPT-6.1 Terra（max）是 48**，**GPT-5.6 Terra（ma
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -322,7 +322,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -333,7 +333,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

@@ -80,7 +80,7 @@ tags:
 
 **国内用户想要国内直达使用可以使用共享账号或者镜像**（目前节点已经被推送了GPT-5）,
 
-镜像图文使用教程：[https://littlemagic8.github.io/2025/05/10/how-to-use-chatshare/](https://littlemagic8.github.io/2025/05/10/how-to-use-chatshare/) 同时也可以添加我微信(aicygg888)（PS:提示添加频繁，可通过文末扫二维码添加），了解实时信息
+镜像图文使用教程：[https://littlemagic8.github.io/2025/05/10/how-to-use-chatshare/](https://littlemagic8.github.io/2025/05/10/how-to-use-chatshare/) 同时也可以添加我微信(aiccps888)（PS:提示添加频繁，可通过文末扫二维码添加），了解实时信息
 
 > **目前除了pro用户能够自由选择模型**，其余用户都只能使用GPT-5统一模型，意味着GPT-5变成了黑盒了，模型也不透明了！需要自由选择模型的可以氪金使用Pro会员，或者找Sam理论！！！
 
@@ -110,13 +110,13 @@ PS：想要体验GPT-5-Pro可以通过原生镜像站，可参考教程：[https
 
 ![img](https://pic1.zhimg.com/80/v2-6a8370e7b1343fd1cd223c428c6e41c8_720w.png)
 
-大家还需要Grok、Gemini、Claude、Cursor代充可以直接找我微信：aicygg888
+大家还需要Grok、Gemini、Claude、Cursor代充可以直接找我微信：aiccps888
 
 
 
 ![img](https://pic1.zhimg.com/80/v2-66e16bc5dbfb0729105eb3f1440a70d2_720w.png)
 
-## **小提示：如果你想使用更多AI产品，可以联系V: aicygg888**
+## **小提示：如果你想使用更多AI产品，可以联系V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成ChatGPT订阅教程：ChatGPTplus独享账号的自助订阅升级（无需开通visa、master等支付卡片、无痛解决chatGPTplus支付问题）**
 >
@@ -126,7 +126,7 @@ PS：想要体验GPT-5-Pro可以通过原生镜像站，可参考教程：[https
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT** **Plus独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude** **Pro订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -134,7 +134,7 @@ PS：想要体验GPT-5-Pro可以通过原生镜像站，可参考教程：[https
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

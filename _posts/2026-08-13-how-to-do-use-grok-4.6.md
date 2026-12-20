@@ -27,7 +27,7 @@ tags:
 >
 > **充值系统地址**：[https://littlemagic8.github.io/gptplus/purchase-grok.html](https://littlemagic8.github.io/gptplus/purchase-grok.html) （用浏览器打开）
 >
-> 不会操作或要 订阅SuperGrok/ Heavy / Cursor Ultra，直接微信：**aicygg888** / **aicygg789**（备注：Grok代充）
+> 不会操作或要 订阅SuperGrok/ Heavy / Cursor Ultra，直接微信：**aiccps888** / **aicygg789**（备注：Grok代充）
 
 ![grok.com SuperGrok 主界面](/img/2026-08-13-grok46/10-grok-home.png)
 
@@ -348,7 +348,7 @@ Eric 拿同一份虚构季报让 4.5 和 4.6 做董事会材料：分析能力�
 
 > 想今晚就复现例子 1～5：先开通 SuperGrok，去 grok.com 或 Cursor / Grok Build 切到 Grok 4.6。  
 > 自助充值：[https://littlemagic8.github.io/gptplus/purchase-grok.html](https://littlemagic8.github.io/gptplus/purchase-grok.html)  
-> 不会操作微信 **aicygg888**（备注：Grok代充）
+> 不会操作微信 **aiccps888**（备注：Grok代充）
 
 ---
 
@@ -488,7 +488,7 @@ Grok 能搜网页和 X，但你不写清楚，它偶尔会用训练记忆充数�
 
 - 只要 Grok 4.6 / Imagine / Grok Build → 买 **SuperGrok $30**
 - 要 Grok Bot → 买 **SuperGrok Heavy**
-- 不确定买哪档，微信 **aicygg888** 说一下用途即可
+- 不确定买哪档，微信 **aiccps888** 说一下用途即可
 
 ### 步骤 2：复制你的 Grok userId
 
@@ -578,7 +578,7 @@ X Premium+ 和 grok.com 订阅是两套账。只为 Grok，优先官网。
 | 出图、出视频、写长文 | SuperGrok；视频很重再看 Plus |
 | 把想法做成能点的第一版 | 4.6 + 短需求 + 「自己点开验收」 |
 | 养 24 小时 AI 同事 | SuperGrok Heavy 或 Cursor Ultra，看 [Grok Bot 教程](https://littlemagic8.github.io/2026/08/13/how-to-do-use-grok-bot/) |
-| 国内付款 | [自助代充](https://littlemagic8.github.io/gptplus/purchase-grok.html) 或微信 aicygg888 |
+| 国内付款 | [自助代充](https://littlemagic8.github.io/gptplus/purchase-grok.html) 或微信 aiccps888 |
 
 **一句话：**  
 Grok 4.6 是现在性价比最高的前线模型之一，适合当日常默认引擎。大多数人先上 SuperGrok 吃模型，真正有重复流程再上 Heavy 玩 [Grok Bot](https://littlemagic8.github.io/2026/08/13/how-to-do-use-grok-bot/)。
@@ -596,7 +596,7 @@ Grok 4.6 是现在性价比最高的前线模型之一，适合当日常默认�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 也可以加：**aicygg789**
@@ -617,7 +617,7 @@ aicygg888
 4. X Premium+
 5. Midjourney 及其他常见 AI 工具
 
-**小提示：想用更多 AI 产品，微信 aicygg888**
+**小提示：想用更多 AI 产品，微信 aiccps888**
 
 > 不想自己开国际信用卡，走自助站即可：
 >

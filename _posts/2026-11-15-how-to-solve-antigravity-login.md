@@ -28,7 +28,7 @@ Google 的 **Antigravity（反重力）** 是谷歌新一代 Agent 开发平台�
 
 > tips: Antigravity 目前对**个人 Gmail 账号免费开放**，但账号"国家/地区归属"必须在支持列表内（中国大陆不在列表中），这也是大部分风控的根源。不想折腾账号和网络的，可以直接购买 Gemini 会员成品号：https://littlemagic8.github.io/gptplus/purchase-gemini.html
 >
-> 遇到问题联系微信：aicygg888
+> 遇到问题联系微信：aiccps888
 
 ---
 
@@ -286,7 +286,7 @@ Antigravity 的登录风控看着吓人，其实逻辑很朴素：
 
 ---
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -298,7 +298,7 @@ Antigravity 的登录风控看着吓人，其实逻辑很朴素：
 
 **方式一：官网镜像（官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -310,7 +310,7 @@ Antigravity 的登录风控看着吓人，其实逻辑很朴素：
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

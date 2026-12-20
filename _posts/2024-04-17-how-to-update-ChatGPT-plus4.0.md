@@ -31,7 +31,7 @@ ai： chatgpt、claude、midjourney、github、poe、suno、PERPLEXITY、heygen�
 
 sms购买连接：[sms](https://sms-activate.org/?ref=6648036) 在[激活]->[购买现成账户]栏就可以选择购买[google/youtube/gmail]进行购买 
 
-**PS:如果您不想折腾这些账号 需要以下账号，请直接联系我微信：aicygg888 （适合多次注册不成功或不想折腾） ins、Gmail、Google、YouTube、ChatGPT、ChatGPT4.0/plus、TikTok、yahoo、fanckbook包括以上但不限于以上账号， 详情请咨询微信：aicygg888**
+**PS:如果您不想折腾这些账号 需要以下账号，请直接联系我微信：aiccps888 （适合多次注册不成功或不想折腾） ins、Gmail、Google、YouTube、ChatGPT、ChatGPT4.0/plus、TikTok、yahoo、fanckbook包括以上但不限于以上账号， 详情请咨询微信：aiccps888**
 
 
 
@@ -48,7 +48,7 @@ sms购买连接：[sms](https://sms-activate.org/?ref=6648036) 在[激活]->[购
 3. **开卡[链接](https://littlemagic8.github.io/pay/)：https://littlemagic8.github.io/pay/**
 4. **openAI官网：https://chat.openai.com/**
 
-（PS：如果不会操作，也可以提供代充、GPT 账号注册等服务，有需要加微信：aicygg888，备注：chatgpt
+（PS：如果不会操作，也可以提供代充、GPT 账号注册等服务，有需要加微信：aiccps888，备注：chatgpt
 
 ## 一、ChatGPT4.0 的优势
 
@@ -75,7 +75,7 @@ https://littlemagic8.github.io/pay/（PS：邀请码记得填上 DW62，这样�
 
 OpenAI 账号[免费注册教程](https://help.bewildcard.com/zh-CN/articles/8129576-openai-%E8%B4%A6%E5%8F%B7%E5%85%8D%E8%B4%B9%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B)
 
-（PS：如果不会操作，也可以提供代充、GPT 账号注册等服务，有需要加微信：aicygg888，备注：chatgpt
+（PS：如果不会操作，也可以提供代充、GPT 账号注册等服务，有需要加微信：aiccps888，备注：chatgpt
 
 ## 三、国内升级 4.0 为什么这么难？
 

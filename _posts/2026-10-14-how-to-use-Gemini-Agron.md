@@ -41,7 +41,7 @@ Argon 是 Google 全新打造的**前沿模型（Frontier Model）**，采用**�
 
 ### 二、哪些用户能使用Argon？
 
-> 作为个人订阅用户尽量Gemini Pro会员,，有需要可以联系客服：aicygg888;
+> 作为个人订阅用户尽量Gemini Pro会员,，有需要可以联系客服：aiccps888;
 > 也可以选择一年的GeminiPro成品号！
 >
 > GeminiPro成品号购买入口传送门：https://littlemagic8.github.io/gptplus/purchase-gemini.html （浏览器打开）
@@ -155,7 +155,7 @@ Argon 是 Google 全新打造的**前沿模型（Frontier Model）**，采用**�
 4. 免费额度内可直接体验，Pro/Ultra 订阅可解锁更高的 Playground 速率限制。
 
 > **ps:**
-> 需要订阅Gemini Pro(包括教育号)可以找 aicygg888
+> 需要订阅Gemini Pro(包括教育号)可以找 aiccps888
 > 或者直接在https://littlemagic8.github.io/gptplus/ （浏览器打开）自助选择需要的AI产品（ChatGPT、Claude、Grok、X、perplexity等）
 
 #### 方式三：Gemini API（最适合集成进产品）
@@ -293,12 +293,12 @@ Google AI Pro 和 Ultra 5x/20x用户趁着目前刚刚发布还没降智，赶�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -312,7 +312,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -323,7 +323,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 
