@@ -134,7 +134,7 @@ GPT-6 Astra 可以出现在 ChatGPT、Codex、ChatGPT Work 和 OpenAI API 等不
 1. **套餐到账**：账户页显示正确套餐和有效期；
 2. **模型开放**：模型选择器中出现 GPT-6、GPT-6 Pro 或 Astra 对应入口。
 
-> tips：如果套餐已经到账但模型暂时没有出现，更可能是分批推送、客户端版本或工作区权限问题，不用重复充值。15分钟左右还没到账请联系客服：aicygg888/aicygg789
+> tips：如果套餐已经到账但模型暂时没有出现，更可能是分批推送、客户端版本或工作区权限问题，不用重复充值。15分钟左右还没到账请联系客服：aiccps888/aicygg789
 
 ---
 
@@ -540,7 +540,7 @@ GPT-6 Astra 充值可以分成两条路线：普通用户购买符合开放范�
 
 想了解 GPT-6 的发布时间、能力、上下文窗口和不同会员的使用次数上限，可以继续阅读：[GPT-6 Astra 发布与使用指南](https://littlemagic8.github.io/2026/09/04/how-about-gpt6-and-how-to-use/)。更多模型、价格与参数细节，可在 OpenAI 官网的 GPT-6 Astra 模型文档和使用指南中查看。
 
-> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aicygg888** / **aicygg789**。
+> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aiccps888** / **aicygg789**。
 >
 > 其它代充 AI 服务见：[https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/)
 >
@@ -562,12 +562,12 @@ GPT-6 Astra 充值可以分成两条路线：普通用户购买符合开放范�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -579,7 +579,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -590,7 +590,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

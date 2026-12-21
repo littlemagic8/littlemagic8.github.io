@@ -144,7 +144,7 @@ mkdir -p ~/.codex && printf 'Always respond in Chinese-simplified\n' > ~/.codex/
 
 Codex 目前只能给订阅了 GPT 会员的用户才能使用，如果你不知道这么升级自己的 GPT Plus 的话，可以使用下方的一键升级：
 
-使用我**开发的GPT一键升级系统**，几分钟内完成，三步搞定~ (需要订阅其它AI服务可以戳我VX：aicygg888)
+使用我**开发的GPT一键升级系统**，几分钟内完成，三步搞定~ (需要订阅其它AI服务可以戳我VX：aiccps888)
 
 >  **GPT 一键升级系统**：[OpenAI GPT代充系统](https://littlemagic8.github.io/gptplus/) ：https://littlemagic8.github.io/gptplus/ (使用浏览器打开)
 
@@ -222,7 +222,7 @@ wsl
 
 接着，就可以在wsl下面，进行运行和部署 Codex CLI。 **安装步骤跟上面的 Ubuntu/Linux 👆 系统 安装的流程一致。**
 
-大家还需要Grok、Gemini、Claude、Cursor等AI工具均可代充，可以直接找我微信：aicygg888
+大家还需要Grok、Gemini、Claude、Cursor等AI工具均可代充，可以直接找我微信：aiccps888
 
 1. 出Midjourney 30刀 质保/不质保
 
@@ -249,7 +249,7 @@ wsl
 🔟 krea 35刀
 🎉ponde30刀
 
-## **小提示：如果你想使用更多AI产品，可以联系V: aicygg888**
+## **小提示：如果你想使用更多AI产品，可以联系V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成ChatGPT订阅教程：ChatGPTplus独享账号的自助订阅升级（无需开通visa、master等支付卡片、无痛解决chatGPTplus支付问题）**
 >
@@ -259,7 +259,7 @@ wsl
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT** **Plus独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude** **Pro订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -267,7 +267,7 @@ wsl
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

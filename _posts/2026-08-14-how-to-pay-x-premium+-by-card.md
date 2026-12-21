@@ -16,7 +16,7 @@ tags:
 ## 准备工作
 
 1. **X 账号**：先登录官网 [https://x.com](https://x.com)
-2. **Visa / Master 美元卡**（需要卡代充联系：**aicygg888** / **aicygg789**）
+2. **Visa / Master 美元卡**（需要卡代充联系：**aiccps888** / **aicygg789**）
 
 > **ps：** 不想自己绑卡、国内支付自助开通，看这篇：[X Premium+ 自助代充教程](https://littlemagic8.github.io/2026/08/16/how-to-sub-x-premium-plus/)  
 > 卡密入口：[https://littlemagic8.github.io/gptplus/purchase-premium.html](https://littlemagic8.github.io/gptplus/purchase-premium.html)
@@ -59,7 +59,7 @@ tags:
 
 到这里就订阅全部结束了，大家就可以去尽情使用Premium+的所有权益了，让他带来更多价值~
 
-> **小提示：** 如果你想使用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aicygg888** / **aicygg789**。
+> **小提示：** 如果你想使用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aiccps888** / **aicygg789**。
 >
 > 其它代充AI服务可以到 [https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/) 获取！！
 
@@ -72,14 +72,14 @@ tags:
 防失联客服 微信
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充** (加的人多，微信防频繁！请扫码)
 
 
 
-## **小提示：如果你想使用更多 AI 产品，可以联系 V: aicygg888**
+## **小提示：如果你想使用更多 AI 产品，可以联系 V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成 ChatGPT 订阅教程：ChatGPTplus 独享账号的自助订阅升级（无需开通 visa、master 等支付卡片、无痛解决 chatGPTplus 支付问题）**
 >
@@ -89,7 +89,7 @@ aicygg888
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT Plus 独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude Pro 订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -97,7 +97,7 @@ aicygg888
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

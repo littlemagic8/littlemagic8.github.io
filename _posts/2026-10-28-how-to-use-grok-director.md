@@ -84,7 +84,7 @@ Director 挂在 Grok Bot 上。Plus 用不了 Grok Bot，也就用不了 Directo
 
 已经是 Premium、Super 或 Ultra 的，直接导入，不用为了 Director 再充一次。Grok、Cursor 和 Grok Bot 共用这一档的周度用量。视频会连续占这个用量，先做短的。
 
-> 充值遇到问题，微信 **aicygg888**，备注 **Grok代充**。
+> 充值遇到问题，微信 **aiccps888**，备注 **Grok代充**。
 
 ### 常见问题
 
@@ -98,7 +98,7 @@ Director 挂在 Grok Bot 上。Plus 用不了 Grok Bot，也就用不了 Directo
 先要一条 30 秒的成片，写上风格，并写明先给你看、不要发布。
 
 **多久到账？**
-以充值页写的时间为准。超过那个时间还是没有 Grok Bot，把订单号发给 aicygg888，备注 **Grok代充**。
+以充值页写的时间为准。超过那个时间还是没有 Grok Bot，把订单号发给 aiccps888，备注 **Grok代充**。
 
 ---
 
@@ -333,12 +333,12 @@ AskGrok（@GrokAsk）用 Director 做了竖屏短剧 DUST WAR 第一集，59 秒
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Grok代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -354,7 +354,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -365,7 +365,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

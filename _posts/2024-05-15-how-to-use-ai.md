@@ -94,7 +94,7 @@ Claude Artifacts是一项革新性功能，旨在提升人工智能辅助对话�
 
 **PS：如果你需要进行自行开户升级可以参考本文：**[**使用支付宝开通订阅ChatGPTPlus**](https://littlemagic8.github.io/2024/09/04/update-ChatGPT-Plus/)
 
-**还有一个镜像账号可以直接找我购买：加微信：aicygg888 也可以参考本文：**[**镜像get**](https://littlemagic8.github.io/2024/09/13/GPT-o1-get/)
+**还有一个镜像账号可以直接找我购买：加微信：aiccps888 也可以参考本文：**[**镜像get**](https://littlemagic8.github.io/2024/09/13/GPT-o1-get/)
 
 分享一个镜像账号，跟官方一模一样，超级好用，点击“立即使用” 
 

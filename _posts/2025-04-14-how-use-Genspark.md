@@ -273,7 +273,7 @@ Genspark会自动保存您的对话历史，您可以：
 
 
 
-## 小提示：如果你想使用更多AI产品，可以联系V: aicygg888
+## 小提示：如果你想使用更多AI产品，可以联系V: aiccps888
 
 > **PS:如果你需要开通自己的ChatGPT Plus、Claude Pro的个人独享账号可以参考教程：**[**使用支付方式订阅开通ChatGPT Plus、Claude Pro教程**](https://littlemagic8.github.io/2024/09/04/update-ChatGPT-Plus/) 
 >
@@ -287,7 +287,7 @@ Genspark会自动保存您的对话历史，您可以：
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

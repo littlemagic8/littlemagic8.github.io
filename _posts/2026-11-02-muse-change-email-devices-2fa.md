@@ -166,4 +166,4 @@ Meta 会向新邮箱发送验证码。打开新邮箱，填写收到的验证码
 
 Muse 的账号安全设置完成后，如果你也需要 ChatGPT Plus、Claude Pro 等 AI 服务，可以访问我们的 [AI 服务自助平台](https://littlemagic8.github.io/gptplus/)，页面提供可购买的充值商品和使用说明。
 
-想直接为自己的 ChatGPT 账号开通 Plus，也可查看 [ChatGPT Plus 自助充值商品](https://littlemagic8.github.io/gptplus/purchase-gpt.html)。遇到使用问题，可添加微信 **aicygg888**，备注：**GPT代充**。
+想直接为自己的 ChatGPT 账号开通 Plus，也可查看 [ChatGPT Plus 自助充值商品](https://littlemagic8.github.io/gptplus/purchase-gpt.html)。遇到使用问题，可添加微信 **aiccps888**，备注：**GPT代充**。

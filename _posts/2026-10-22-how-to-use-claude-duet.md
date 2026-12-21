@@ -31,7 +31,7 @@ Meta：Muse
 >
 > Claude Pro 代充入口：https://littlemagic8.github.io/gptplus/purchase-claude.html （浏览器打开）
 >
-> 需要 Max，或充值遇到问题，联系客服：aicygg888
+> 需要 Max，或充值遇到问题，联系客服：aiccps888
 >
 > 如果需要快速使用上可以试试grok bot，体验下来很不错，参考图文教程：https://littlemagic8.github.io/2026/10/18/how-to-use-grok-bot/
 
@@ -197,7 +197,7 @@ Duet 不单独卖。没有 Pro 或 Max，候补也进不去。官方订阅要境
 
 > **Claude Pro 代充**：[https://littlemagic8.github.io/gptplus/purchase-claude.html](https://littlemagic8.github.io/gptplus/purchase-claude.html)
 >
-> 自助系统充的是 **Pro**。要 **Max** 请联系 aicygg888，不要用 Pro 卡密去硬充。
+> 自助系统充的是 **Pro**。要 **Max** 请联系 aiccps888，不要用 Pro 卡密去硬充。
 >
 > 更完整的图文在这里：[一分钟搞定 Claude Pro 充值](https://littlemagic8.github.io/2026/08/16/how-to-sub-claudepro/)。
 
@@ -239,11 +239,11 @@ Duet 不单独卖。没有 Pro 或 Max，候补也进不去。官方订阅要境
 | 还在 Pro 或其它订阅期内 | 等过期变回 Free |
 | 团队账号，或填了团队 ID | 不行，要用个人用户 ID |
 | Billing 有欠款，或还绑着卡 | 先取消自动续费、删掉其它付款方式、结清欠款 |
-| 要 Max | 联系 aicygg888，不要用 Pro 卡密 |
+| 要 Max | 联系 aiccps888，不要用 Pro 卡密 |
 
 ### 第四步：确认 Pro 到账，再去排队
 
-头像 → Settings → Account / Billing，显示 **Pro** 就是到账。还显示 Free 的话，退出再登录。仍然不对，把订单号和用户 ID 发给 aicygg888。
+头像 → Settings → Account / Billing，显示 **Pro** 就是到账。还显示 Free 的话，退出再登录。仍然不对，把订单号和用户 ID 发给 aiccps888。
 
 ![到账后相当于开通了 Subscribe to Pro 这一档](/img/2026-08-16-how-to-sub-claudepro/upgrade-2.png)
 
@@ -268,7 +268,7 @@ Claude Duet 是 Claude 第一次做成「会先来找你」的个人智能体：
 
 现在能用的人，要同时是 Pro 或 Max、Claude 账号在美国，并且已经收到候补邀请邮件。它包含在 Pro 和 Max 里，不再另收费，但后台巡检会计入原有额度。Free、Team、Enterprise，以及不在美国的账号，研究预览还进不去。
 
-国内如果要先把账号升到 Pro，用本站卡密代充，只交用户 ID。升到 Pro 只满足三件里的一件，账号地区不变，还要自己去产品页排队等邀请。Max 直接联系 aicygg888。
+国内如果要先把账号升到 Pro，用本站卡密代充，只交用户 ID。升到 Pro 只满足三件里的一件，账号地区不变，还要自己去产品页排队等邀请。Max 直接联系 aiccps888。
 
 ## 联系我们
 
@@ -279,12 +279,12 @@ Claude Duet 是 Claude 第一次做成「会先来找你」的个人智能体：
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Claude代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -300,7 +300,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -311,7 +311,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

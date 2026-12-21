@@ -108,11 +108,11 @@ tags:
 
 镜像站1：https://littlemagic8.github.io/pay/（记得使用邀请码：DW62 有优惠噢）
 
-镜像站2：https://chatshare.biz/ （账号找：aicygg888）
+镜像站2：https://chatshare.biz/ （账号找：aiccps888）
 
 ## 方案七：使用成品账号
 
-成品账号ChatGPT/ChatGPTPlus/ChatGPTPro购买：添加微信 aicygg888 (记得备注噢)
+成品账号ChatGPT/ChatGPTPlus/ChatGPTPro购买：添加微信 aiccps888 (记得备注噢)
 
 ### **小提示：**
 
@@ -126,7 +126,7 @@ tags:
 > 不想自己注册账号，可以用方式二
 >
 > > 方式二：添加微信购买
-> > 微信：**aicygg888** (备注镜像账号哦)
+> > 微信：**aiccps888** (备注镜像账号哦)
 
 欢迎加微信
 

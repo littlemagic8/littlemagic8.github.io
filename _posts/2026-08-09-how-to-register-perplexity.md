@@ -93,7 +93,7 @@ Perplexity对于国内用户使用A社Claude的大模型也比较友好，需要
 
 
 
-**小提示：** 如果你想使用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aicygg888** / **aicygg789**。
+**小提示：** 如果你想使用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aiccps888** / **aicygg789**。
 
 ## 联系我们
 
@@ -104,7 +104,7 @@ Perplexity对于国内用户使用A社Claude的大模型也比较友好，需要
 防失联客服 微信
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充** (加的人多，微信防频繁！请扫码)
@@ -113,7 +113,7 @@ aicygg888
 
 可代付 Gpt Pro、Team，无需上号，详情找客服！
 
-大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，可以直接找我微信：aicygg888
+大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，可以直接找我微信：aiccps888
 
 1. 出 Midjourney 30刀 质保/不质保
 2. 出 ChatGPT pro200刀质保
@@ -124,7 +124,7 @@ aicygg888
 
 **低价代打以下 Ai 产品，全部比官网价格低 (无质保)** 1️⃣ gptplus成品/链接代充 2️⃣ pika10/35成品/代充 3️⃣ flowith20成品/代充 4️⃣ manus39代充 5️⃣ naturalreader21刀 6️⃣ runway35刀 7️⃣ minimax39刀 8️⃣ bolt.new 25刀 9️⃣ lovart19刀 🔟 krea 35刀 🎉 ponde30刀
 
-## **小提示：如果你想使用更多 AI 产品，可以联系 V: aicygg888**
+## **小提示：如果你想使用更多 AI 产品，可以联系 V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成 ChatGPT 订阅教程：ChatGPTplus 独享账号的自助订阅升级（无需开通 visa、master 等支付卡片、无痛解决 chatGPTplus 支付问题）**
 >
@@ -134,7 +134,7 @@ aicygg888
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT Plus 独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude Pro 订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -142,7 +142,7 @@ aicygg888
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

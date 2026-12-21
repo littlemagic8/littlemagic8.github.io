@@ -21,7 +21,7 @@ tags:
 
 > 需要订阅的童鞋传送门：
 >
-> **ChatGPT Pro自助充值入口**：[https://littlemagic8.github.io/gptplus/purchase-gpt.html](https://littlemagic8.github.io/gptplus/purchase-gpt.html)（浏览器打开），客服微信：**aicygg888**（备注 **GPT代充**）
+> **ChatGPT Pro自助充值入口**：[https://littlemagic8.github.io/gptplus/purchase-gpt.html](https://littlemagic8.github.io/gptplus/purchase-gpt.html)（浏览器打开），客服微信：**aiccps888**（备注 **GPT代充**）
 >
 > Skydive 的使用门槛是 **ChatGPT Pro 起步（Plus 用不了）**，详见第五节。
 
@@ -189,7 +189,7 @@ Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Code
 
 > **ChatGPT 自助充值入口**：[https://littlemagic8.github.io/gptplus/purchase-gpt.html](https://littlemagic8.github.io/gptplus/purchase-gpt.html)（浏览器打开）
 >
-> 客服微信：**aicygg888**（备注 **GPT代充**）
+> 客服微信：**aiccps888**（备注 **GPT代充**）
 
 - Plus / Pro 均可咨询代充，自助平台下单拿卡密自己操作，**不用交账号密码**，一般 **2-10 分钟到账**；
 - 想先低成本体验 ChatGPT 本体的，官网镜像共享账号国内网络直连可用：登录地址 https://chatshare.biz/ ，购买地址 https://littlemagic8.github.io/buychat/ （镜像账号不含 Skydive，桌面 Agent 这类功能必须 Pro 起步的正式订阅）。
@@ -230,7 +230,7 @@ Skydive **没有独立的额度池**，消耗的就是套餐里 ChatGPT 和 Code
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
@@ -243,7 +243,7 @@ aicygg888
 
 ![公众号](/img/v2-4e622b64238b20948a02e0c988ca5704_720w.png)
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -261,7 +261,7 @@ aicygg888
 
 **方式一：官网镜像（官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -272,7 +272,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

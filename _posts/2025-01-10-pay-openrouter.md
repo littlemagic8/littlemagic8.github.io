@@ -238,7 +238,7 @@ OpenRouter 有许多优点
 
 > **PS：如果你想使用镜像账号可以参考本文** [镜像账号](https://littlemagic8.github.io/2024/09/13/GPT-o1-get/)
 >
-> **或者微信加我获取 aicygg888**
+> **或者微信加我获取 aiccps888**
 
 欢迎加微信
 

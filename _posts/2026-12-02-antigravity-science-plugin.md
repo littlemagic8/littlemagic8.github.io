@@ -27,7 +27,7 @@ DeepMind 在 12 月 1 日官宣了一个对科研党相当有杀伤力的更新�
 >
 > **免费名额申请**：[https://antigravity.google/use-cases/science](https://antigravity.google/use-cases/science)
 >
-> **Gemini 自助代充入口**：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html)（浏览器打开），客服微信：**aicygg888**
+> **Gemini 自助代充入口**：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html)（浏览器打开），客服微信：**aiccps888**
 
 ## 一、三大技能：提数据、查引文、找论文
 
@@ -143,7 +143,7 @@ DeepMind 在 12 月 1 日官宣了一个对科研党相当有杀伤力的更新�
 
 > **Gemini 自助代充入口**：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html) （浏览器打开）
 >
-> 客服微信：**aicygg888**（备注 **Gemini代充**）
+> 客服微信：**aiccps888**（备注 **Gemini代充**）
 
 详细流程（下单 → 取 token → 激活 → 到账确认 → 高频问答）之前写过一步步的图文教程：[Gemini Pro / Ultra 国内升级教程｜Antigravity 反重力安装、使用及代充指南](https://littlemagic8.github.io/2026/11/30/how-sub-gemini/)。
 
@@ -171,12 +171,12 @@ DeepMind 在 12 月 1 日官宣了一个对科研党相当有杀伤力的更新�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Gemini代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -190,7 +190,7 @@ aicygg888
 
 **方式一：官网镜像（官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -201,7 +201,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

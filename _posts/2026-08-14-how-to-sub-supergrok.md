@@ -14,7 +14,7 @@ tags:
 ## 准备工作
 
 1. **Grok ID**：先登录官网 [grok.com](https://grok.com)；ID 获取地址：[https://grok.com/api/auth/session](https://grok.com/api/auth/session)
-2. **卡密**：SuperGrok 自助充值系统所需的卡密（需要卡代充联系：**aicygg888** / **aicygg789**）
+2. **卡密**：SuperGrok 自助充值系统所需的卡密（需要卡代充联系：**aiccps888** / **aicygg789**）
 
 下面是获取卡密和 Grok ID 的详细图文步骤。
 
@@ -68,7 +68,7 @@ tags:
 
 到这里订阅就全部结束了，可以去用 SuperGrok 的全部权益。生图、做视频，再搭配 Grok Build 写文章，体验很不错。
 
-> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aicygg888** / **aicygg789**。
+> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aiccps888** / **aicygg789**。
 >
 > 其它代充 AI 服务见：[https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/)
 >
@@ -85,12 +85,12 @@ tags:
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -102,7 +102,7 @@ aicygg888
 
 **方式一：按教程自行购买**
 
-遇到问题联系微信：aicygg888  
+遇到问题联系微信：aiccps888
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）  
 购买地址：https://littlemagic8.github.io/buychat/
 
@@ -112,7 +112,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

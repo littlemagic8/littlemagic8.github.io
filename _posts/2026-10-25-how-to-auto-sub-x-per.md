@@ -23,7 +23,7 @@ tags:
 >
 > 自助充值入口：https://littlemagic8.github.io/gptplus/purchase-grok.html （浏览器打开）
 >
-> 充值遇到问题，联系客服：aicygg888
+> 充值遇到问题，联系客服：aiccps888
 
 ## 一、新版权益是什么
 
@@ -105,7 +105,7 @@ Value 很长，要整段复制。图里的值已经涂掉。
 4. 往下看 **Grok dashboard**。下面应写着 **Your Grok and Cursor accounts are linked**，表示 Grok 和 Cursor 已经连上。
 5. 两行都在，Premium 月卡就是到账了。
 
-如果充值之后，Subscription 仍是 Free，先等几分钟，刷新页面后再打开一次「账户」。超过充值页写的到账时间仍没有变化，把订单号发给客服：aicygg888。
+如果充值之后，Subscription 仍是 Free，先等几分钟，刷新页面后再打开一次「账户」。超过充值页写的到账时间仍没有变化，把订单号发给客服：aiccps888。
 
 ![到账后显示 Subscription Premium，并且 Grok 与 Cursor 已关联](/img/2026-10-25-how-to-auto-sub-x-per/05-premium.png)
 
@@ -144,12 +144,12 @@ Plus 不含 Grok Bot，也就没有 Claude Opus 5.5 的自动路由。要四合�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Grok代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -165,7 +165,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -176,7 +176,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

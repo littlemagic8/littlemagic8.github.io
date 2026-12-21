@@ -192,7 +192,7 @@ Gemini 的 GIF 由最新的视频模型 **Gemini Omni 1.2 Flash** 驱动——�
 
 - **代充 Google AI Pro**（在你自己的 Google 账号上开通，2 分钟快速到账，无需海外信用卡）：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html)
 - **一年期 Gemini Pro 成品号**（交付可直接登录的账号）：同上页面自选；
-- 需要 **Ultra** 的（视频生成额度更高），直接联系客服微信：**aicygg888**。
+- 需要 **Ultra** 的（视频生成额度更高），直接联系客服微信：**aiccps888**。
 
 开通后打开 Gemini 应用 → 输入 GIF 描述或上传照片 → 生成后复制/下载即可。自己有外币卡的也可以看教程手动开通：[Gemini Pro 怎么订阅](https://littlemagic8.github.io/2026/10/20/how-to-use-gemini-pro/)。
 
@@ -238,12 +238,12 @@ GIF 动图这条赛道，11 月被 ChatGPT 和 Gemini 卷成了"双雄会"：**G
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -259,7 +259,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -270,7 +270,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

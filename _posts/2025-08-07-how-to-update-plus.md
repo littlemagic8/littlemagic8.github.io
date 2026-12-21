@@ -36,9 +36,9 @@ GPT-5马上发布了，大家想要第一时间用上GPT-5的可以参考本文�
 
 ![img](https://pic1.zhimg.com/80/v2-b706045d6bd0b1c2dafa91f22dd3bcdf_720w.png)
 
-1、 兑换卡密（购买激活码）： https://yk.dtyuedan.cn///details/31A1EAC9  遇到卡密库存不足的情况请联系微信：aicygg888 进行补货
+1、 兑换卡密（购买激活码）： https://yk.dtyuedan.cn///details/31A1EAC9  遇到卡密库存不足的情况请联系微信：aiccps888 进行补货
 
-2、 充值系统（真正充值的页面）： https://chongzhi.pro/?lang=zh-CN&site=aicygg888 (站内有视频教程，购买激活码之后可以直接打开充值系统进行充值)
+2、 充值系统（真正充值的页面）： https://chongzhi.pro/?lang=zh-CN&site=aiccps888 (站内有视频教程，购买激活码之后可以直接打开充值系统进行充值)
 
 > tips：如果微信报错，则复制到浏览器打开；
 
@@ -72,7 +72,7 @@ GPT-5马上发布了，大家想要第一时间用上GPT-5的可以参考本文�
 
  卡密（激活码）购买网址: https://yk.dtyuedan.cn///details/31A1EAC9
 
- ① 打开「[充值网址](https://chongzhi.pro/?lang=zh-CN&site=aicygg888)」（https://chongzhi.pro/?lang=zh-CN&site=aicygg888），进到充值页面 充值可以先看操作视频：
+ ① 打开「[充值网址](https://chongzhi.pro/?lang=zh-CN&site=aiccps888)」（https://chongzhi.pro/?lang=zh-CN&site=aiccps888），进到充值页面 充值可以先看操作视频：
 
 ![img](https://picx.zhimg.com/80/v2-d8dca0a8f5a6e354a1ce87682d20fd5c_720w.png)
 
@@ -150,13 +150,13 @@ Q3： 充值后没变成 Plus？ → 先退出账号重新登录；若仍未生�
 
 
 
-大家还需要Grok、Gemini、Claude、Cursor代充可以直接找我微信：aicygg888
+大家还需要Grok、Gemini、Claude、Cursor代充可以直接找我微信：aiccps888
 
 
 
 ![img](https://pic1.zhimg.com/80/v2-66e16bc5dbfb0729105eb3f1440a70d2_720w.png)
 
-## **小提示：如果你想使用更多AI产品，可以联系V: aicygg888**
+## **小提示：如果你想使用更多AI产品，可以联系V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成ChatGPT订阅教程：ChatGPTplus独享账号的自助订阅升级（无需开通visa、master等支付卡片、无痛解决chatGPTplus支付问题）**
 >
@@ -166,7 +166,7 @@ Q3： 充值后没变成 Plus？ → 先退出账号重新登录；若仍未生�
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT** **Plus独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude** **Pro订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -174,7 +174,7 @@ Q3： 充值后没变成 Plus？ → 先退出账号重新登录；若仍未生�
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

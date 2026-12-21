@@ -281,7 +281,7 @@ codex doctor
 
 入口也可以直接打开：[https://littlemagic8.github.io/gptplus/purchase-gpt.html](https://littlemagic8.github.io/gptplus/purchase-gpt.html)
 
-Pro / Codex 加量不清楚选哪档，微信 **aicygg888** / **aicygg789** 说一下用途即可。
+Pro / Codex 加量不清楚选哪档，微信 **aiccps888** / **aicygg789** 说一下用途即可。
 
 ---
 
@@ -294,7 +294,7 @@ Pro / Codex 加量不清楚选哪档，微信 **aicygg888** / **aicygg789** 说�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）

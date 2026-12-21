@@ -24,7 +24,7 @@ tags:
 
 > tips: Images 2.6 已经向 ChatGPT **所有套餐**（包括免费用户）全球推送，覆盖桌面端、移动端和网页版，但免费用户生图次数有限，想畅玩还是建议上付费会员。如需订阅 ChatGPT Plus/Pro，可参考图文教程：[https://littlemagic8.github.io/2026/08/16/how-to-sub-gptplus/](https://littlemagic8.github.io/2026/08/16/how-to-sub-gptplus/)
 
-> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aicygg888** / **aicygg789**。
+> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aiccps888** / **aicygg789**。
 >
 > 其它代充 AI 服务见：[https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/)
 >
@@ -336,12 +336,12 @@ GPT-image-2.6 把 ChatGPT 生图从"又快又准的静态图工具"推进到"会
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -353,7 +353,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -364,7 +364,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

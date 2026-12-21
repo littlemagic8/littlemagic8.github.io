@@ -17,7 +17,7 @@ Gemini 是 Google 的 AI 助手。大家口头说的 **Gemini Pro**，现在挂�
 
 2026 年 10 月 20 日笔者按网页实际订阅走了一遍。下面按这个顺序写：它是什么、能干什么、有银行卡怎么一步步开通，以及开通之后怎么取消，避免下个月继续扣款。
 
-> ps：有银行卡的童鞋可以按下面的图文自己订阅。没有银行卡的童鞋请联系客服：aicygg888
+> ps：有银行卡的童鞋可以按下面的图文自己订阅。没有银行卡的童鞋请联系客服：aiccps888
 >
 > 需要 Gemini Pro 成品号请在这里选购：https://littlemagic8.github.io/gptplus/purchase-gemini.html （浏览器打开）
 
@@ -163,7 +163,7 @@ Gemini 是 Google 的 AI 助手。大家口头说的 **Gemini Pro**，现在挂�
 
 **2. 没有能扣美元的卡怎么办？**
 
-按文首联系客服 aicygg888，或者在成品号页面选购：https://littlemagic8.github.io/gptplus/purchase-gemini.html
+按文首联系客服 aiccps888，或者在成品号页面选购：https://littlemagic8.github.io/gptplus/purchase-gemini.html
 
 **3. 会自动续费吗？**
 
@@ -232,7 +232,7 @@ Google AI Pro 就是现在的 Gemini Pro，月费在本次页面上是 US$19.99�
 
 要在同一个 Google 账号里用 Claude，订的是 Google AI Ultra，然后在 Antigravity 里选 Claude Sonnet 5.5 (thinking) 或 Claude Opus 5.5 (thinking)。直接扣费的 Pro 也能用这两个，试用版 Pro 不能。详见第五节。
 
-没有卡、或者想直接要成品号，联系客服 aicygg888，或打开 https://littlemagic8.github.io/gptplus/purchase-gemini.html 。
+没有卡、或者想直接要成品号，联系客服 aiccps888，或打开 https://littlemagic8.github.io/gptplus/purchase-gemini.html 。
 
 ## 联系我们
 
@@ -243,12 +243,12 @@ Google AI Pro 就是现在的 Gemini Pro，月费在本次页面上是 US$19.99�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -262,7 +262,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -273,7 +273,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

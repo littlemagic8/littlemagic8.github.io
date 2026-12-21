@@ -27,7 +27,7 @@ tags:
 6. **API 价格**和省钱要点
 7. **国内怎么开通** Gemini Pro
 
-> ps：Neon 只有 **Google AI Pro 和 Ultra** 订阅用户能用。有银行卡的可以按 [Gemini Pro 怎么订阅](https://littlemagic8.github.io/2026/10/20/how-to-use-gemini-pro/) 自己开通。没有外币卡的，联系客服微信：**aicygg888** （大家需要Ultra成品号直接找客服），或直接打开代充页：https://littlemagic8.github.io/gptplus/purchase-gemini.html （浏览器打开）
+> ps：Neon 只有 **Google AI Pro 和 Ultra** 订阅用户能用。有银行卡的可以按 [Gemini Pro 怎么订阅](https://littlemagic8.github.io/2026/10/20/how-to-use-gemini-pro/) 自己开通。没有外币卡的，联系客服微信：**aiccps888** （大家需要Ultra成品号直接找客服），或直接打开代充页：https://littlemagic8.github.io/gptplus/purchase-gemini.html （浏览器打开）
 
 ---
 
@@ -305,7 +305,7 @@ HN 讨论帖发布首日冲到 **728 分、600+ 评论**。主流观点（转述
 
 没有外币卡的，两个办法：
 
-1. **联系客服微信 aicygg888**，代升级到 Pro 或 Ultra，支付宝/微信付款；
+1. **联系客服微信 aiccps888**，代升级到 Pro 或 Ultra，支付宝/微信付款；
 2. **选一年的 Gemini Pro 成品号**：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html)（浏览器打开）。
 
 成品号 = 交付一个可登录的账号；代充 = 在你自己的 Google 账号上开通。**2 分钟快速到账，无需海外信用卡**，支持企业批量代充。
@@ -322,7 +322,7 @@ HN 讨论帖发布首日冲到 **728 分、600+ 评论**。主流观点（转述
 - 社区：HN 首日 **728 分、600+ 评论**，主流评价「Opus 5.5 同档、写字更好、速度飞快（约 122–127 token/秒）」；r/codex 提醒详细实测还少；也有负面反馈，评价尚在两极期。
 - 安全：Gray Swan 提示注入攻击成功率 **0.0%**（对手最高 28.7%），AutoBaxBench 76%、SEC-bench Pro 90.5% 双第一。
 - 价格：$3 / $15，缓存 $0.15，1M 上下文；默认档单任务成本比 Carbon 便宜 32%，比顶级对手便宜 50%–80%。
-- 国内开通：微信 **aicygg888**，或代充页 https://littlemagic8.github.io/gptplus/purchase-gemini.html
+- 国内开通：微信 **aiccps888**，或代充页 https://littlemagic8.github.io/gptplus/purchase-gemini.html
 
 ## 联系我们
 
@@ -333,12 +333,12 @@ HN 讨论帖发布首日冲到 **728 分、600+ 评论**。主流观点（转述
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -354,7 +354,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -365,7 +365,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

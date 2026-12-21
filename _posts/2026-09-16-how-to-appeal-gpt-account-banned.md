@@ -23,7 +23,7 @@ tags:
 
 问题来了：**ChatGPT 账号被封了怎么申诉？如何预防 GPT 封号？** 下面就详细讲一下封号申诉入口以及预防方式。
 
-> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aicygg888** / **aicygg789**。
+> **小提示：** 想用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aiccps888** / **aicygg789**。
 >
 > 其它代充 AI 服务见：[https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/)
 >
@@ -145,7 +145,7 @@ Thank you for your time.
 
 **4. 被封了怎么办最实际？**
 
-先走一遍申诉流程（万一误封呢），同时不要慌：本次封号比例预估 5%～10%，大多数人没事。需要继续用的可以注册新号或联系微信 **aicygg888** 代充，别耽误正事。
+先走一遍申诉流程（万一误封呢），同时不要慌：本次封号比例预估 5%～10%，大多数人没事。需要继续用的可以注册新号或联系微信 **aiccps888** 代充，别耽误正事。
 
 ## 总结
 
@@ -162,12 +162,12 @@ Thank you for your time.
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -179,7 +179,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -190,7 +190,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 
