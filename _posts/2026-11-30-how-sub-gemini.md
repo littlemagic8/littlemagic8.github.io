@@ -23,7 +23,7 @@ tags:
 >
 > **Gemini 自助代充入口**：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html) （浏览器打开）
 >
-> 客服微信：**aicygg888**
+> 客服微信：**aiccps888**
 
 ## **一、Gemini 4 Neon 和 Carbon 咋样？**
 
@@ -60,7 +60,7 @@ iPhone / iPad 用户可以在支持订阅的 App Store 地区下载 Gemini 或 G
 
 > **Gemini 充值入口**：https://littlemagic8.github.io/gptplus/purchase-gemini.html （浏览器打开）
 >
-> 充值遇到问题，联系客服：aicygg888
+> 充值遇到问题，联系客服：aiccps888
 
 支持 Gemini Pro、Ultra 5x 和 Ultra 20x，充自己的账号。我自己 11 月份刚通过这个渠道升了个 Ultra 5x，Gemini 和 Antigravity 一直正常用到现在，没出过幺蛾子。
 
@@ -92,7 +92,7 @@ token 是你自己登录时、在你自己浏览器里生成的，客服全程�
 
 付款成功后页面会立即给出**充值码**，复制保存好，下一步要用。
 
-> 下单前有疑问，先咨询客服：aicygg888
+> 下单前有疑问，先咨询客服：aiccps888
 
 ### **3. 第二步：登录 Google，复制整段 token**
 
@@ -278,7 +278,7 @@ export HTTPS_PROXY="http://127.0.0.1:7890"
 
 购买入口：https://littlemagic8.github.io/gptplus/purchase-gemini.html
 
-客服微信：**aicygg888**，备注 **Gemini代充**。
+客服微信：**aiccps888**，备注 **Gemini代充**。
 
 ## 联系我们
 
@@ -289,12 +289,12 @@ export HTTPS_PROXY="http://127.0.0.1:7890"
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Gemini代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -308,7 +308,7 @@ aicygg888
 
 **方式一：官网镜像（官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -319,7 +319,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

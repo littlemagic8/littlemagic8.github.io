@@ -118,13 +118,13 @@ Business 只支持**国际主流信用卡**支付（Visa/Mastercard 等），国
 
 > ChatGPTPlus/Pro充值入口：[https://littlemagic8.github.io/gptplus/](https://littlemagic8.github.io/gptplus/)
 >
-> 客服微信：**aicygg888**（备注：Business 代充订阅）
+> 客服微信：**aiccps888**（备注：Business 代充订阅）
 
 ### 手把手教程
 
 **第 1 步：获取卡信息（卡号/有效期/CVV）**
 
-> 联系客服微信：**aicygg888**（备注：Business 代充订阅）
+> 联系客服微信：**aiccps888**（备注：Business 代充订阅）
 >
 > 供参考，卡信息实际以客服给的为准
 
@@ -192,7 +192,7 @@ Business 只支持**国际主流信用卡**支付（Visa/Mastercard 等），国
 
 这次 Business 双倍用量活动的本质是：**用 Standard/Premium 两档席位 + 12 月额度共享 + 限时双倍，把团队用户全面拉进 Business**。对团队来说，11 月 30 日前开通等于花一份钱用到年底双倍量，是今年最值得上车的团队套餐活动；个人重度用户也可以借机单开 1 席 Premium 上车。
 
-有 Business 开通、国际卡充值问题，联系客服微信：**aicygg888** 。
+有 Business 开通、国际卡充值问题，联系客服微信：**aiccps888** 。
 
 ## 联系我们
 
@@ -203,12 +203,12 @@ Business 只支持**国际主流信用卡**支付（Visa/Mastercard 等），国
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Business代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -222,7 +222,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -233,7 +233,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

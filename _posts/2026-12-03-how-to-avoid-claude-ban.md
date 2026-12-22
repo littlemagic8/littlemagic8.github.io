@@ -29,7 +29,7 @@ tags:
 
 > **Claude Pro 代充入口**：[https://littlemagic8.github.io/gptplus/purchase-claude.html](https://littlemagic8.github.io/gptplus/purchase-claude.html)（浏览器打开，支持 KYC 验证）
 >
-> 客服微信：**aicygg888**（备注 **Claude代充 或者kyc验证**）
+> 客服微信：**aiccps888**（备注 **Claude代充 或者kyc验证**）
 
 ## 一、Anthropic 怎么标记风控账号的
 
@@ -133,7 +133,7 @@ KYC 弹出确实说明环境被**盯上了**，正确理解是「补考」而不
 
 ### 3. iOS 内购：目前比较稳的自助路径
 
-> 我们支持卡充和ios内购，需要的童鞋直接联系客服微信：**aicygg888**（备注 **Claude代充**）
+> 我们支持卡充和ios内购，需要的童鞋直接联系客服微信：**aiccps888**（备注 **Claude代充**）
 >
 > **或者打开Claude Pro 代充入口**：[https://littlemagic8.github.io/gptplus/purchase-claude.html](https://littlemagic8.github.io/gptplus/purchase-claude.html)（浏览器打开，支持 KYC 验证）
 
@@ -192,7 +192,7 @@ claude账号(claude 使用没有100%稳的，随时保持本地工作，数据�
 
 > **Claude Pro 代充入口**：[https://littlemagic8.github.io/gptplus/purchase-claude.html](https://littlemagic8.github.io/gptplus/purchase-claude.html)（浏览器打开）
 >
-> 客服微信：**aicygg888**（备注 **Claude代充**）
+> 客服微信：**aiccps888**（备注 **Claude代充**）
 
 - **支付宝/微信人民币付款**，无需境外信用卡，一般 **2-10 分钟到账**；
 - **不用交账号密码**，自助下单拿卡密自己操作；
@@ -207,7 +207,7 @@ claude账号(claude 使用没有100%稳的，随时保持本地工作，数据�
 | 还在 Pro / 其它订阅期内 | 等过期变回 Free 再充 |
 | 团队账号 / 填了团队 ID | 不行，要用个人账号 |
 | Billing 有 overdue 欠款或还绑着卡 | 先取消自动续费、删掉其它付款方式、结清欠款 |
-| 要 Max | 联系客服 **aicygg888**，不要用 Pro 卡密硬充 |
+| 要 Max | 联系客服 **aiccps888**，不要用 Pro 卡密硬充 |
 
 > **风险说明**：封号和支付方式无关，核心还是上文讲的环境与行为。环境越干净号越稳，代充解决的是「支付难 + KYC 难」，不能替你把环境搞干净。不能接受风险请勿下单。
 
@@ -239,7 +239,7 @@ claude账号(claude 使用没有100%稳的，随时保持本地工作，数据�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Claude代充**（加的人多，微信防频繁，请扫码）
@@ -252,7 +252,7 @@ aicygg888
 
 ![公众号](/img/v2-4e622b64238b20948a02e0c988ca5704_720w.png)
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -270,7 +270,7 @@ aicygg888
 
 **方式一：官网镜像（官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -281,7 +281,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

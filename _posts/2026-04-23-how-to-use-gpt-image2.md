@@ -14,7 +14,7 @@ OpenAI 于 2026 年 4 月 21 日正式推出 **ChatGPT Images 2.0**，其底层�
 
 ![image-20260423203141343](https://raw.githubusercontent.com/littlemagic8/img-repo/refs/heads/main/img/image-20260423203141343.png)
 
-本文笔者首先介绍本次gpt-image-2模型主要更新内容，然后会教大家如何自助订阅ChatGPTPlus，如需订阅ChatGPTPro、GeminiPro可以联系笔者(aicygg888)；接着给大家展示不同场景gpt-image-2生图能力，所有图片都与Gemini家的nano-banana2进行对比，大家一起跟我来看看到底到底哪个模型生图能力更胜一筹！！
+本文笔者首先介绍本次gpt-image-2模型主要更新内容，然后会教大家如何自助订阅ChatGPTPlus，如需订阅ChatGPTPro、GeminiPro可以联系笔者(aiccps888)；接着给大家展示不同场景gpt-image-2生图能力，所有图片都与Gemini家的nano-banana2进行对比，大家一起跟我来看看到底到底哪个模型生图能力更胜一筹！！
 
 ### 一、gpt-image-2 相比之前模型的主要更新
 根据 OpenAI 官方发布页和开发者社区公告，gpt-image-2 带来以下核心升级：
@@ -180,7 +180,7 @@ Thinking 模式下可生成更连贯的多页故事。
 防失联客服 QQ/微信同号
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**
@@ -194,7 +194,7 @@ aicygg888
 
 
 
-大家还需要Grok、Gemini、Claude、Cursor等AI工具均可代充，可以直接找我微信：aicygg888
+大家还需要Grok、Gemini、Claude、Cursor等AI工具均可代充，可以直接找我微信：aiccps888
 
 1. 出Midjourney 30刀 质保/不质保
 
@@ -221,7 +221,7 @@ aicygg888
 🔟 krea 35刀
 🎉ponde30刀
 
-## **小提示：如果你想使用更多AI产品，可以联系V: aicygg888**
+## **小提示：如果你想使用更多AI产品，可以联系V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成ChatGPT订阅教程：ChatGPTplus独享账号的自助订阅升级（无需开通visa、master等支付卡片、无痛解决chatGPTplus支付问题）**
 >
@@ -231,7 +231,7 @@ aicygg888
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT** **Plus独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude** **Pro订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -239,7 +239,7 @@ aicygg888
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

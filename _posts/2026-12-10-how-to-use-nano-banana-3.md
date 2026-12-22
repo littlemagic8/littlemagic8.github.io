@@ -23,7 +23,7 @@ Google DeepMind 在 12 月 8 日官宣：**nano-banana-3 正式 GA（全量可�
 
 > 
 >
-> **Gemini 自助代充入口**：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html)（浏览器打开），客服微信：**aicygg888**（备注 **Gemini代充**）
+> **Gemini 自助代充入口**：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html)（浏览器打开），客服微信：**aiccps888**（备注 **Gemini代充**）
 
 ## 一、nano-banana-3 有哪些更新
 
@@ -291,7 +291,7 @@ token 计费口径：输入 **$1.50/百万**，文本与思考输出 **$7.50/百
 
 > **Gemini 自助代充入口**：[https://littlemagic8.github.io/gptplus/purchase-gemini.html](https://littlemagic8.github.io/gptplus/purchase-gemini.html)（浏览器打开）
 >
-> 客服微信：**aicygg888**（备注 **Gemini代充**）
+> 客服微信：**aiccps888**（备注 **Gemini代充**）
 
 下单 → 取 token → 激活 → 到账确认的完整图文流程，之前写过一步步的教程：[Gemini Pro / Ultra 国内升级教程](https://littlemagic8.github.io/2026/11/30/how-sub-gemini/)。
 
@@ -332,12 +332,12 @@ token 计费口径：输入 **$1.50/百万**，文本与思考输出 **$7.50/百
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Gemini代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -355,7 +355,7 @@ aicygg888
 
 **方式一：官网镜像（官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -366,7 +366,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

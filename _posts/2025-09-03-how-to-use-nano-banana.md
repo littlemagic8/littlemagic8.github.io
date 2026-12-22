@@ -46,7 +46,7 @@ Gemini Nano-Banana可以通过多种方式访问：
 
 tips: 免费版有水印，付费（Gemini Advanced）无限使用。
 
-> **ps: 需要代充订阅Gemini Advanced可以找我（aicygg888）**
+> **ps: 需要代充订阅Gemini Advanced可以找我（aiccps888）**
 
 ### 官网地址
 
@@ -164,7 +164,7 @@ Gemini Nano-Banana的强大在于多场景适应。下面我选了5个热门领�
 
 就这种感觉~
 
-Gemini Nano-Banana 有抽卡的几率，有条件的还是订阅Gemini advanced会员吧！**需要订阅gemini 会员可以找我：aicygg888** 
+Gemini Nano-Banana 有抽卡的几率，有条件的还是订阅Gemini advanced会员吧！**需要订阅gemini 会员可以找我：aiccps888**
 
 有疑问评论区见，一起脑洞大开~ 🚀🍌
 
@@ -183,7 +183,7 @@ Gemini Nano-Banana 有抽卡的几率，有条件的还是订阅Gemini advanced�
 
 # 其它代充服务
 
-大家还需要Grok、Gemini、Claude、Cursor等AI工具均可代充，可以直接找我微信：aicygg888
+大家还需要Grok、Gemini、Claude、Cursor等AI工具均可代充，可以直接找我微信：aiccps888
 
 1. 出Midjourney 30刀 质保/不质保
 
@@ -210,7 +210,7 @@ Gemini Nano-Banana 有抽卡的几率，有条件的还是订阅Gemini advanced�
 🔟 krea 35刀
 🎉ponde30刀
 
-## **小提示：如果你想使用更多AI产品，可以联系V: aicygg888**
+## **小提示：如果你想使用更多AI产品，可以联系V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成ChatGPT订阅教程：ChatGPTplus独享账号的自助订阅升级（无需开通visa、master等支付卡片、无痛解决chatGPTplus支付问题）**
 >
@@ -220,7 +220,7 @@ Gemini Nano-Banana 有抽卡的几率，有条件的还是订阅Gemini advanced�
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT** **Plus独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude** **Pro订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -228,7 +228,7 @@ Gemini Nano-Banana 有抽卡的几率，有条件的还是订阅Gemini advanced�
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

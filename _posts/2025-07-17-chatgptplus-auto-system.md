@@ -12,7 +12,7 @@ tags:
 
 国内最新**如何通过微信的方式进行升级 ChatGPT Plus**，解决无法升级GPT或者银行卡支付绑定失败的问题。
 
-最近因为wildcard虚拟卡**无法充值**，很多小伙伴需要在找wildcard的替代，很多伙伴需要**升级自己的ChatGPT Plus**，下面介绍一个平替解决方案。**请大家持续关注本自动充值系统，后续也会提供superGrok、Geminipro的充值！！！ 最新的消息会发布在朋友圈可添加V: aicygg888 了解最新消息**
+最近因为wildcard虚拟卡**无法充值**，很多小伙伴需要在找wildcard的替代，很多伙伴需要**升级自己的ChatGPT Plus**，下面介绍一个平替解决方案。**请大家持续关注本自动充值系统，后续也会提供superGrok、Geminipro的充值！！！ 最新的消息会发布在朋友圈可添加V: aiccps888 了解最新消息**
 
 所以**部署了一个专门的ChatGPT Plus升级系统**，支付方式可以通过微信购买对应的卡密信息就可以进行升级，简单方便，全程大概5分钟就完成。
 
@@ -76,7 +76,7 @@ tags:
 
 
 
-## **小提示：如果你想使用更多AI产品，可以联系V: aicygg888**
+## **小提示：如果你想使用更多AI产品，可以联系V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成ChatGPT订阅教程：ChatGPTplus独享账号的自助订阅升级（无需开通visa、master等支付卡片、无痛解决chatGPTplus支付问题）**
 >
@@ -92,13 +92,13 @@ tags:
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > *1、*[**镜像账号购买**](https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/)：[https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/](https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/ )  *2、*[**镜像账号购买参考**](https://littlemagic8.github.io/2025/04/10/how-use-share-AI-model/) https://littlemagic8.github.io/2025/04/10/how-use-share-AI-model/
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

@@ -35,7 +35,7 @@ tags:
 | **SuperGrok 自助充值** | [https://littlemagic8.github.io/gptplus/purchase-grok.html](https://littlemagic8.github.io/gptplus/purchase-grok.html) |
 | **官方绑卡订阅页** | [https://x.com/i/premium_sign_up](https://x.com/i/premium_sign_up) |
 
-> 客服微信：**aicygg888** / **aicygg789**（约 9:00–24:00，节假日不休）
+> 客服微信：**aiccps888** / **aicygg789**（约 9:00–24:00，节假日不休）
 
 ## 一：Premium+ 权益与使用次数
 
@@ -263,7 +263,7 @@ Premium+ 是 X 平台**最高档**付费会员——不是「多一个小蓝勾�
 
 2. **一张支持国际支付的 Visa / Mastercard**
    - 可自行申请境外虚拟卡
-   - 或联系客服微信 **aicygg888 / aicygg789** 咨询手动发卡 / 可用卡方案
+   - 或联系客服微信 **aiccps888 / aicygg789** 咨询手动发卡 / 可用卡方案
    - 卡内余额建议略高于当次应付金额（预留汇率与少量手续费）
 
 3. **网络环境**
@@ -384,7 +384,7 @@ Premium+ 是 X 平台**最高档**付费会员——不是「多一个小蓝勾�
 
 - 页面打不开：先关代理/梯子
 - 不向任何渠道提供密码
-- 问题联系 **aicygg888 / aicygg789**，报订单号
+- 问题联系 **aiccps888 / aicygg789**，报订单号
 
 ---
 
@@ -436,7 +436,7 @@ Premium+ 是 X 平台**最高档**付费会员——不是「多一个小蓝勾�
 
 **Q4：ID 填错了怎么办？**
 
-联系 **aicygg888 / aicygg789**，报订单号。
+联系 **aiccps888 / aicygg789**，报订单号。
 
 **Q5：为什么绑卡一直失败？**
 
@@ -483,7 +483,7 @@ Premium+ 是 X 平台**最高档**付费会员——不是「多一个小蓝勾�
 
 | 项目 | 信息 |
 | :--- | :--- |
-| 微信客服 | **aicygg888** / **aicygg789** |
+| 微信客服 | **aiccps888** / **aicygg789** |
 | 工作时间 | 约 9:00 – 24:00（节假日不休） |
 | X Premium(+) 自助站 | [https://littlemagic8.github.io/gptplus/purchase-premium.html](https://littlemagic8.github.io/gptplus/purchase-premium.html) |
 | SuperGrok 自助站 | [https://littlemagic8.github.io/gptplus/purchase-grok.html](https://littlemagic8.github.io/gptplus/purchase-grok.html) |
@@ -492,7 +492,7 @@ Premium+ 是 X 平台**最高档**付费会员——不是「多一个小蓝勾�
 
 > ps: 联系时建议提供：产品类型、订单号/支付截图、账号 ID（可打码）、报错原文或截图。
 
-**小提示：** 如果你想使用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aicygg888** / **aicygg789**。
+**小提示：** 如果你想使用更多 AI 产品（ChatGPT Plus、Claude、Gemini、SuperGrok 等），可以联系微信：**aiccps888** / **aicygg789**。
 
 **免责声明：** 本教程仅供操作指导。X / xAI 的套餐、价格、权益、额度与风控可能随时调整，一切以官方页面与自助充值站实时信息为准。请遵守 X 平台用户协议。
 
@@ -507,7 +507,7 @@ Premium+ 是 X 平台**最高档**付费会员——不是「多一个小蓝勾�
 防失联客服 微信
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**
@@ -517,7 +517,7 @@ aicygg888
 
 可代付 Gpt Pro、Team，无需上号，详情找客服！
 
-大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，可以直接找我微信：aicygg888
+大家还需要 Grok、Gemini、Claude、Cursor 等 AI 工具均可代充，可以直接找我微信：aiccps888
 
 1. 出 Midjourney 30刀 质保/不质保
 2. 出 ChatGPT pro200刀质保
@@ -539,7 +539,7 @@ aicygg888
 🔟 krea 35刀
 🎉 ponde30刀
 
-## **小提示：如果你想使用更多 AI 产品，可以联系 V: aicygg888**
+## **小提示：如果你想使用更多 AI 产品，可以联系 V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成 ChatGPT 订阅教程：ChatGPTplus 独享账号的自助订阅升级（无需开通 visa、master 等支付卡片、无痛解决 chatGPTplus 支付问题）**
 >
@@ -549,7 +549,7 @@ aicygg888
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT Plus 独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude Pro 订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -557,7 +557,7 @@ aicygg888
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

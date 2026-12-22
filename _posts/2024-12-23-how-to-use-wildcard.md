@@ -14,7 +14,7 @@ tags:
 
 如果你只想使用ChatGPTplus Grok Gemini DeepSeek Claude这些模型：可以直接使用原生镜像站，更多详细信息：
 
-**遇到问题，联系微信**：aicygg888
+**遇到问题，联系微信**：aiccps888
 **ChatGPT镜像站登录地址**：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录
 **自动购买地址，买完即可用 购买地址**：https://littlemagic8.github.io/buychat/
 

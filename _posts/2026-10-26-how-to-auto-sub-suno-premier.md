@@ -18,7 +18,7 @@ Suno Premier 可以自助代充。不用把账号交给客服，也不用交密�
 
 > Suno Premier 购买入口：https://aigpt8.xyz/shop/W3JEJKNX/uygiv3 （浏览器打开）
 >
-> 充值遇到问题，联系客服：aicygg888
+> 充值遇到问题，联系客服：aiccps888
 >
 > 更早的 Suno 注册说明在这里：[什么是 Suno](https://littlemagic8.github.io/2024/12/23/how-to-use-suno/) （只参考用法，代充的话直接往下看）套餐额度和官网标价以你打开的 Suno 页面为准。
 
@@ -63,13 +63,13 @@ https://auth.suno.com/v1/client?__clerk_api_version=2025-11-10&_clerk_js_version
 
 > ps: 这个地址必须在已经登录 Suno 的同一个浏览器里打开。换一个没登录的浏览器，token页面内容是空的，或者看不到 token：回到 [suno.com](https://suno.com/) 看是否仍登录着，登录后再打开一次上面的地址。
 
-> tips：账户 ID 是 UUID，形如 `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`。充值认的是刚才复制的整段 token，整段里对应的就是这个账号。不确定是不是这个号，先别提交，联系客服 aicygg888
+> tips：账户 ID 是 UUID，形如 `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`。充值认的是刚才复制的整段 token，整段里对应的就是这个账号。不确定是不是这个号，先别提交，联系客服 aiccps888
 
 ## 四、确认 Premier 已经到账
 
 提交之后等充值页的处理结果。通常 2-5 分钟完成，最长不超过 10 分钟。
 
-用取 token 的同一个账号打开 [suno.com](https://suno.com/)，看会员是否已经是 Premier。超过 10 分钟仍没有变化，把订单号发给客服：aicygg888。
+用取 token 的同一个账号打开 [suno.com](https://suno.com/)，看会员是否已经是 Premier。超过 10 分钟仍没有变化，把订单号发给客服：aiccps888。
 
 充值完成后可以在 Suno 退出登录。退出之后，刚才那条 token 就不能再当登录凭证用。
 
@@ -89,7 +89,7 @@ Suno 账户 ID 是 UUID，形如 `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`。获取
 
 **4. 多久到账？**
 
-通常 2-5 分钟，最长不超过 10 分钟。超时把订单号发给 aicygg888。
+通常 2-5 分钟，最长不超过 10 分钟。超时把订单号发给 aiccps888。
 
 ## 总结
 
@@ -97,7 +97,7 @@ Suno 账户 ID 是 UUID，形如 `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`。获取
 
 购买入口：https://aigpt8.xyz/shop/W3JEJKNX/uygiv3
 
-客服微信：aicygg888，备注 **Suno代充**。
+客服微信：aiccps888，备注 **Suno代充**。
 
 ## 联系我们
 
@@ -108,12 +108,12 @@ Suno 账户 ID 是 UUID，形如 `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`。获取
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**Suno代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -133,7 +133,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -144,7 +144,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

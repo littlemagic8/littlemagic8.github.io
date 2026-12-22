@@ -32,7 +32,7 @@ tags:
 >
 > **充值系统地址**：[https://littlemagic8.github.io/gptplus/purchase-grok.html](https://littlemagic8.github.io/gptplus/purchase-grok.html) （用浏览器打开）
 >
-> 不会操作或要 订阅SuperGrok/ Heavy / Cursor Ultra，直接微信：**aicygg888** / **aicygg789**（备注：Grok代充）
+> 不会操作或要 订阅SuperGrok/ Heavy / Cursor Ultra，直接微信：**aiccps888** / **aicygg789**（备注：Grok代充）
 
 ![Grok Bot 官方视觉](/img/2026-08-13-grok46/01-grokbot-hero.jpg)
 
@@ -495,7 +495,7 @@ Skill 要用时，桌面输入框打 `/`；提某个 Bot、群、插件，打 `@
 
 - 要 Grok Bot → 买 **SuperGrok Heavy**
 - 只要模型 / 生图 / Grok Build → 买 SuperGrok $30，用法见 [4.6 那篇](https://littlemagic8.github.io/2026/08/13/how-to-do-use-grok-4.6/)
-- 不确定买哪档，微信 **aicygg888** 说一下用途即可
+- 不确定买哪档，微信 **aiccps888** 说一下用途即可
 
 ### 步骤 2：复制你的 Grok userId
 
@@ -578,7 +578,7 @@ Skill 要用时，桌面输入框打 `/`；提某个 Bot、群、插件，打 `@
 | :--- | :--- |
 | 体验模型 / 生图 / 写代码 | 订 SuperGrok，看 [Grok 4.6](https://littlemagic8.github.io/2026/08/13/how-to-do-use-grok-4.6/) |
 | 养 24 小时 AI 同事 | SuperGrok Heavy 或 Cursor Ultra，按本文装 Grok Bot |
-| 国内付款 | [自助代充](https://littlemagic8.github.io/gptplus/purchase-grok.html) 或微信 aicygg888 |
+| 国内付款 | [自助代充](https://littlemagic8.github.io/gptplus/purchase-grok.html) 或微信 aiccps888 |
 
 **一句话：**  
 Grok Bot 是另一档产品，第一次让「AI 同事」有自己的电脑和班表。大多数人先上 SuperGrok 吃模型，真正有重复流程再上 Heavy。
@@ -596,7 +596,7 @@ Grok Bot 是另一档产品，第一次让「AI 同事」有自己的电脑和�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 也可以加：**aicygg789**
@@ -617,7 +617,7 @@ aicygg888
 4. X Premium+
 5. Midjourney 及其他常见 AI 工具
 
-**小提示：想用更多 AI 产品，微信 aicygg888**
+**小提示：想用更多 AI 产品，微信 aiccps888**
 
 > 不想自己开国际信用卡，走自助站即可：
 >

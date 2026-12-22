@@ -15,7 +15,7 @@ tags:
 
 Google 在 24 日凌晨发了一篇 [《5 位创作者用 Argon 做了什么》](https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-builders/)。里面的 5 个案例在 X 上都能找到原帖，可以照着复现。同一天，Gemini Notebook 也变成了 Gemini 里的连接应用，聊天里直接 @ 就能查笔记本、新建笔记本。
 
-> ps：有银行卡的童鞋可以按 [Gemini Pro 怎么订阅](https://littlemagic8.github.io/2026/10/20/how-to-use-gemini-pro/) 自己开通。没有银行卡的童鞋请联系客服：aicygg888
+> ps：有银行卡的童鞋可以按 [Gemini Pro 怎么订阅](https://littlemagic8.github.io/2026/10/20/how-to-use-gemini-pro/) 自己开通。没有银行卡的童鞋请联系客服：aiccps888
 >
 > 也可以选择一年的 Gemini Pro 成品号：https://littlemagic8.github.io/gptplus/purchase-gemini.html （浏览器打开）
 >
@@ -130,7 +130,7 @@ Google 在 24 日凌晨发了一篇 [《5 位创作者用 Argon 做了什么》]
 
 没有银行卡的，两个办法，和站内其它 Gemini 文一样：
 
-1. 联系客服微信 **aicygg888**。需要订阅 Gemini Pro，包括教育号，也可以直接找这个微信。
+1. 联系客服微信 **aiccps888**。需要订阅 Gemini Pro，包括教育号，也可以直接找这个微信。
 2. 选一年的 Gemini Pro 成品号：https://littlemagic8.github.io/gptplus/purchase-gemini.html （浏览器打开）。成品号是交付一个可登录的账号；代充是在你现有的 Google 账号上开通。支付宝或微信付款，由客服协助。
 
 代充和成品号解决的是开通 **Google AI Pro**。账号仍是免费或 Plus 时，Argon 还是打不开。
@@ -143,7 +143,7 @@ Argon 的入口是：开发者走 API 或 AI Studio；Ultra 和付费 Pro 走 An
 
 Gemini Notebook 已经是连接应用。聊天里输入 @Gemini Notebook，就能查、建、加资料、存笔记。欧洲经济区默认关闭。
 
-没有外币卡，联系 aicygg888，或在 https://littlemagic8.github.io/gptplus/purchase-gemini.html 选 Gemini Pro 成品号。
+没有外币卡，联系 aiccps888，或在 https://littlemagic8.github.io/gptplus/purchase-gemini.html 选 Gemini Pro 成品号。
 
 ## 联系我们
 
@@ -154,12 +154,12 @@ Gemini Notebook 已经是连接应用。聊天里输入 @Gemini Notebook，就�
 防失联客服微信：
 
 ```
-aicygg888
+aiccps888
 ```
 
 添加好友请备注：**GPT代充**（加的人多，微信防频繁，请扫码）
 
-## 小提示：想用更多 AI 产品，可以联系 V: aicygg888
+## 小提示：想用更多 AI 产品，可以联系 V: aiccps888
 
 > **如果不想开通信用卡，可参考：无需开通信用卡完成 ChatGPT 订阅教程。**
 >
@@ -175,7 +175,7 @@ aicygg888
 
 **方式一：官网镜像（chatgpt官网共享账号，国内网络可访问）按教程自行购买**
 
-遇到问题联系微信：aicygg888
+遇到问题联系微信：aiccps888
 
 登录地址：https://chatshare.biz/ （复制到浏览器打开，用购买成功后的账号密码登录）
 购买地址：https://littlemagic8.github.io/buychat/
@@ -186,7 +186,7 @@ aicygg888
 
 **方式二：不想自己注册，添加微信购买**
 
-微信：**aicygg888**（备注：镜像账号）
+微信：**aiccps888**（备注：镜像账号）
 
 欢迎加微信：
 

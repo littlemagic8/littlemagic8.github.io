@@ -112,7 +112,7 @@ wildcard虚拟卡官网：wildcard官网入口：https://littlemagic8.github.io/
 > 不想自己注册账号，可以用方式二
 >
 > > 方式二：添加微信购买
-> > 微信：**aicygg888** (备注镜像账号哦)
+> > 微信：**aiccps888** (备注镜像账号哦)
 
 欢迎加微信
 

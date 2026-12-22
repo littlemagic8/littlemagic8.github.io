@@ -169,13 +169,13 @@ GPT自动续费取消路径：个人设置 -> 账户 -> 订阅管理
 
 # 其它代充服务
 
-大家还需要Grok、Gemini、Claude、Cursor代充可以直接找我微信：aicygg888
+大家还需要Grok、Gemini、Claude、Cursor代充可以直接找我微信：aiccps888
 
 
 
 ![img](https://pic1.zhimg.com/80/v2-66e16bc5dbfb0729105eb3f1440a70d2_720w.png)
 
-## **小提示：如果你想使用更多AI产品，可以联系V: aicygg888**
+## **小提示：如果你想使用更多AI产品，可以联系V: aiccps888**
 
 > **如果不想开通信用卡可以参考：无需开通信用卡完成ChatGPT订阅教程：ChatGPTplus独享账号的自助订阅升级（无需开通visa、master等支付卡片、无痛解决chatGPTplus支付问题）**
 >
@@ -185,7 +185,7 @@ GPT自动续费取消路径：个人设置 -> 账户 -> 订阅管理
 
 方式一：通过教程自行购买：
 
-（遇到问题，联系微信：aicygg888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
+（遇到问题，联系微信：aiccps888 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录 自动购买地址，买完即可用 购买地址：https://littlemagic8.github.io/buychat/ ）
 
 > - **ChatGPT** **Plus独享账号教程**：https://littlemagic8.github.io/2025/07/17/chatgptplus-auto-system/
 > - **Claude** **Pro订阅指南**：https://littlemagic8.github.io/2024/12/09/ChatGPT-and-Cluade/
@@ -193,7 +193,7 @@ GPT自动续费取消路径：个人设置 -> 账户 -> 订阅管理
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 

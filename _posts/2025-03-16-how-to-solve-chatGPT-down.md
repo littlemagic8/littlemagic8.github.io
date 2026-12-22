@@ -84,7 +84,7 @@ https://littlemagic8.github.io/2025/03/03/solve-GPT-not-work/
 
 准备工作：
 
-遇到问题，联系微信：aicygg888
+遇到问题，联系微信：aiccps888
 登录地址：https://chatshare.biz/ (复制到浏览器打开）用购买成功后的账号密码登录
 **自动购买地址，买完即可用** 购买地址：https://fk.i6ls.com//links/3C9CE3BA
 
@@ -92,7 +92,7 @@ https://littlemagic8.github.io/2025/03/03/solve-GPT-not-work/
 
 ### 二、如何使用 ChatGPTPlus、Claude Pro？
 
-### 第一步：购买账号（也可添加我微信：aicygg888 （PS:加微信备注：共享账号））进行购买，88/每月，分为
+### 第一步：购买账号（也可添加我微信：aiccps888 （PS:加微信备注：共享账号））进行购买，88/每月，分为
 
 1.1 首次使用：需要账号进行登陆
 
@@ -162,7 +162,7 @@ https://littlemagic8.github.io/pay/ 的虚拟卡
 
 不想自己注册账号，可以用方式二
 
-> *方式二：添加微信购买 微信：***aicygg888** *(备注镜像账号哦)*
+> *方式二：添加微信购买 微信：***aiccps888** *(备注镜像账号哦)*
 
 欢迎加微信
 
